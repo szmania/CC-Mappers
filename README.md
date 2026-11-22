@@ -54,6 +54,41 @@ Submods, submod addons, and other general addons are not required.
 
 The mapper tools support LLM-assisted unit assignment and roster review. All LLM behavior is configured in a JSON file passed via `--llm-config` (see `mapper_tools/llm_config.json` for a complete example).
 
+### Laya Decision Engine (vegaml)
+
+The mapper tools integrate the **laya / vegaml** decision engine as a fast, deterministic first pass for high-volume LLM decisions (unit replacement, faction assignment, MAA classification, pool curation, subculture assignment, preset assignment, naval roster, prefix inference, name matching, rank assignment, and more).
+
+**How it works:**
+- laya treats every candidate answer as a "valley" in an energy landscape and returns where the input particle settles — a single forward pass, deterministic, constant cost, no text generation.
+- Each answer carries `choice`/`score`/`noul`, calibrated `probabilities`, a conformal `prediction_set`, `abstain`/`unbound` flags, and a `route` (`auto`/`review`).
+- **Gate on `route`, never on raw confidence.** `route == "auto"` applies the decision directly; `route == "review"` falls back to the existing LLM path (litellm/g4f with retries and the reviewer+judge tournament).
+- **Continuous learning:** confirmed outcomes (from LLM fallback, human review, and reflection memory) are folded into `agent.fit()` at run-end, so laya improves on CC-Mappers' specific domain without fine-tuning.
+
+**CLI flag:**
+- `--no-laya` — disable the laya decision engine for the run; all decisions use the LLM path. laya is **ON by default** (Q5).
+
+**Config block** (`global_settings.laya` in the LLM config JSON):
+```json
+"laya": {
+  "enabled": true,
+  "mode": "gated",
+  "checkpoint": "classic",
+  "device": "cpu",
+  "max_options": 20,
+  "enabled_questions": [],
+  "policy_dir": null
+}
+```
+- `mode`: `"shadow"` (compute + log only, never gate — Phase 1) or `"gated"` (apply on `route == "auto"` — Phases 3–4). Default `"gated"`.
+- `enabled_questions`: empty list = all questions in the §15.4 matrix; a list of `question_id`s restricts laya to those (canary rollout).
+- `policy_dir`: null -> `<cache_dir>/<tag>/laya_policy/` (calibration bundle location).
+- Precedence: CLI `--no-laya` > `global_settings.laya.enabled` > default true.
+
+**Graceful degradation:** if the `laya` package is absent, the run continues via the LLM path with a single WARNING. Per-request predict failures fall through to the LLM for that request only. A sliding-window p95 latency guard self-disables laya for the run if CPU latency exceeds 2.0 s.
+
+**Training log:** every decision is appended to `mapper_tools/llm_cache/<tag>/laya_training_log.jsonl` (append-only, latest line per request hash wins). The learner folds this log plus negative rows from reflection memory into `agent.fit()` at run-end and persists the calibration bundle to `<cache_dir>/<tag>/laya_policy/`.
+
+### Reviewer Tiers
 ### Reviewer Tiers
 
 Roster and culture review passes can use multiple independent reviewer models:

@@ -1,4 +1,7 @@
 """QA verification: should_apply truth table (plan jev §15.10)."""
+import sys
+sys.path.insert(0, '.')
+
 from mapper_tools.laya_decision_adapter import should_apply, LayaDecision
 
 pool = {'att_unit_a', 'att_unit_b'}
