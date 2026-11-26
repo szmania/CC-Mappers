@@ -1,3 +1,9 @@
+---
+permalink: cc-mappers/readme
+title: README
+type: note
+---
+
 # CC-Mappers
 Mappers for [Crusader Conflicts](https://github.com/szmania/Crusader-Wars/releases/latest), Community Successor for Crusader Wars mod.
 
