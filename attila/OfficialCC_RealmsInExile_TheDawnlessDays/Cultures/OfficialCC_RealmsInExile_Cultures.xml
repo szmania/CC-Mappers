@@ -5,18 +5,18 @@
   </Heritage>
   <Heritage name="heritage_northern_adunaic" faction="Northern Enedwaith">
     <Culture name="black_numenorean" faction="Corsairs" />
-    <Culture name="old_umbarean" faction="Corsairs of Umbar" />
+    <Culture name="old_umbarean" faction="Umbar" />
     <Culture name="adurim" faction="Arnor" />
     <Culture name="anadrim" faction="Corsairs" />
     <Culture name="andrunai" faction="Corsair Freebooters" />
-    <Culture name="edledhrim" faction="Corsairs" />
+    <Culture name="edledhrim" faction="Arnor" />
     <Culture name="hyarmenedain" faction="Arnor" />
     <Culture name="pharazaini" faction="Corsairs" />
     <Culture name="sakalaze" faction="Corsairs" />
   </Heritage>
   <Heritage name="heritage_southern_adunaic" faction="Southern Enedwaith">
     <Culture name="south_adunai_colonial" faction="Harondor Tribes" />
-    <Culture name="anbalukkhori" faction="Corsairs of Umbar" />
+    <Culture name="anbalukkhori" faction="Umbar" />
     <Culture name="Default" faction="Haradrim" />
     <Culture name="kharadunaim" faction="Haradrim" />
     <Culture name="tanturaki" faction="Haradrim" />
@@ -42,6 +42,7 @@
     <Culture name="tuladunai" faction="Haradrim" />
     <Culture name="zimraden" faction="Haradrim" />
     <Culture name="zimradunai" faction="Haradrim" />
+    <Culture name="Hispania" faction="Haradrim" />
   </Heritage>
   <Heritage name="heritage_ainur" faction="Arnor">
     <Culture name="istari" faction="Arnor" />
@@ -56,39 +57,40 @@
     <Culture name="baradhrim" faction="Haradrim" />
     <Culture name="lossoth" faction="Northern Enedwaith" />
     <Culture name="Default" faction="Gondor" />
-    <Culture name="angmarrim" faction="Gundabad" />
+    <Culture name="angmarrim" faction="Angmar" />
     <Culture name="balsharim" faction="Haradrim" />
   </Heritage>
-  <Heritage name="heritage_bellakari" faction="Haradrim">
-    <Culture name="bellakarani" faction="Corsairs of Umbar" />
+  <Heritage name="heritage_bellakari" faction="Moors">
+    <Culture name="bellakarani" faction="Umbar" />
     <Culture name="bellakaze" faction="Haradrim" />
     <Culture name="felayan" faction="Haradrim" />
-    <Culture name="bellanarud" faction="Corsairs of Umbar" />
-    <Culture name="mardrukan" faction="Corsairs of Umbar" />
+    <Culture name="bellanarud" faction="Umbar" />
+    <Culture name="mardrukan" faction="Umbar" />
     <Culture name="bellakarsag" faction="Haradrim" />
     <Culture name="bellaruze" faction="Haradrim" />
     <Culture name="bozisharani" faction="Haradrim" />
     <Culture name="edledhrim" faction="Haradrim" />
-    <Culture name="hyarmenedain" faction="Haradrim" />
+    <Culture name="hyarmenedain" faction="Arnor" />
     <Culture name="pharazaini" faction="Haradrim" />
     <Culture name="phurutunaim" faction="Haradrim" />
+    <Culture name="Arran" faction="Arran" />
   </Heritage>
   <Heritage name="heritage_old_daen" faction="Dunlending Tribes">
-    <Culture name="daen" faction="Dunlending Tribes" />
+    <Culture name="daen" faction="Dunlending" />
   </Heritage>
-  <Heritage name="heritage_daen_lintis" faction="Dunlending Tribes">
+  <Heritage name="heritage_daen_lintis" faction="Ebdanians">
     <Culture name="Default" faction="Dunlending Tribes" />
     <Culture name="enedhwaithrim" faction="Drúedain" />
-    <Culture name="daen_lintis" faction="Dunlending Tribes" />
-    <Culture name="adornaen" faction="Dunlending Tribes" />
-    <Culture name="dunlending" faction="Dunlending Tribes" />
-    <Culture name="dunmen" faction="Dunlending Tribes" />
+    <Culture name="daen_lintis" faction="Dunlending" />
+    <Culture name="adornaen" faction="Dunlending" />
+    <Culture name="dunlending" faction="Dunlending" />
+    <Culture name="dunmen" faction="Dunlending" />
     <Culture name="isengard_dunlending" faction="Dunlending" />
     <Culture name="saralain" faction="Dunlending Tribes" />
     <Culture name="angrastrim" faction="Dunlending Tribes" />
     <Culture name="druthuirim" faction="Dunlending Tribes" />
-    <Culture name="dunelending" faction="Dunlending Tribes" />
-    <Culture name="enedwaithrim" faction="Dunlending Tribes" />
+    <Culture name="dunelending" faction="Dunlending" />
+    <Culture name="enedwaithrim" faction="Dunlending" />
     <Culture name="frecalings" faction="Dunlending Tribes" />
     <Culture name="fulcagrim" faction="Dunlending Tribes" />
     <Culture name="isenfolk_dunlending" faction="Dunlending Tribes" />
@@ -96,10 +98,10 @@
     <Culture name="neudaen" faction="Northern Enedwaith" />
     <Culture name="stonefort_dunlending" faction="Dunlending Tribes" />
   </Heritage>
-  <Heritage name="heritage_daen_coentis" faction="Drúedain">
-    <Culture name="daen_coentis" faction="Drúedain" />
+  <Heritage name="heritage_daen_coentis" faction="Feredrim">
+    <Culture name="daen_coentis" faction="Dunlending" />
     <Culture name="andrastrim" faction="Drúedain" />
-    <Culture name="coenfir" faction="Drúedain" />
+    <Culture name="coenfir" faction="Dunlending" />
     <Culture name="coenmor" faction="Drúedain" />
     <Culture name="eredrim" faction="Drúedain" />
     <Culture name="andradain" faction="Arnor" />
@@ -115,11 +117,10 @@
     <Culture name="southlander" faction="Dunlending Tribes" />
     <Culture name="Default" faction="Drúedain" />
     <Culture name="Eregion" faction="Eregion" />
-    <Culture name="Feredrim" faction="Feredrim" />
   </Heritage>
   <Heritage name="heritage_danan_lin" faction="Haradrim">
-    <Culture name="danan_lin" faction="Dunlending Tribes" />
-    <Culture name="danaine" faction="Dunlending Tribes" />
+    <Culture name="danan_lin" faction="Dunlending" />
+    <Culture name="danaine" faction="Dunlending" />
     <Culture name="donan" faction="Haradrim" />
     <Culture name="nurnoth" faction="Anduin-Vale" />
     <Culture name="bairgathrim" faction="Anduin-Vale" />
@@ -132,24 +133,24 @@
     <Culture name="southlander" faction="Anduin-Vale" />
   </Heritage>
   <Heritage name="heritage_druedain" faction="Drúedain">
-    <Culture name="druedain" faction="Drúedain" />
-    <Culture name="honnin" faction="Drúedain" />
+    <Culture name="druedain" faction="Dunlending" />
+    <Culture name="honnin" faction="Dunlending" />
     <Culture name="beffraen" faction="Drúedain" />
     <Culture name="chaialla" faction="Drúedain" />
     <Culture name="yatali_gan" faction="Drúedain" />
   </Heritage>
   <Heritage name="heritage_dunedain" faction="Arnor">
-    <Culture name="numenorean" faction="Arnor" />
+    <Culture name="numenorean" faction="Numenorean" />
     <Culture name="dunedain" faction="Arnor" />
     <Culture name="belfalathrim" faction="Dol Amroth" />
     <Culture name="gondorian" faction="Gondor" />
-    <Culture name="arnorian" faction="Arnor" />
-    <Culture name="dunedain_ranger" faction="Arnor" />
+    <Culture name="arnorian" faction="Northern Dunedain" />
+    <Culture name="dunedain_ranger" faction="Northern Dunedain" />
     <Culture name="harondorim" faction="Harondor" />
     <Culture name="orodbedhrim" faction="Gondor" />
-    <Culture name="uialedain" faction="Arnor" />
+    <Culture name="uialedain" faction="Northern Dunedain" />
     <Culture name="Default" faction="Arnor" />
-    <Culture name="caledhrim" faction="Arnor" />
+    <Culture name="caledhrim" faction="Northern Dunedain" />
     <Culture name="umbaredain" faction="Northern Dunedain" />
     <Culture name="andradain" faction="Arnor" />
     <Culture name="anfalathrim" faction="anfalas" />
@@ -172,13 +173,17 @@
     <Culture name="arthedanian" faction="Arnor" />
     <Culture name="cardolain" faction="Arnor" />
     <Culture name="cardolanian" faction="Arnor" />
-    <Culture name="new_arnorian" faction="Arnor" />
+    <Culture name="new_arnorian" faction="Northern Dunedain" />
     <Culture name="new_dunedain" faction="Arnor" />
     <Culture name="rhudauredain" faction="Rhudaur" />
     <Culture name="rhudaurian" faction="Rhudaur" />
     <Culture name="rhudaurrim" faction="Rhudaur" />
+    <Culture name="Armenia" faction="Armenia" />
+    <Culture name="Caledonians" faction="Caledonians" />
+    <Culture name="Macedonia" faction="Macedonia" />
+    <Culture name="Roxolanians" faction="Roxolanians" />
+    <Culture name="Varinians" faction="Varinians" />
     <Culture name="anorien" faction="anorien" />
-    <Culture name="harondor" faction="harondor" />
     <Culture name="lamedon" faction="lamedon" />
   </Heritage>
   <Heritage name="heritage_broadbeam" faction="Khazad-dum">
@@ -192,13 +197,13 @@
   </Heritage>
   <Heritage name="heritage_ioriag" faction="Variags">
     <Culture name="kykuria" faction="Variags" />
-    <Culture name="asdriag" faction="Variags" />
+    <Culture name="asdriag" faction="Easterlings" />
     <Culture name="odhriag" faction="Variags" />
-    <Culture name="magriag" faction="Variags" />
-    <Culture name="ioriag" faction="Variags" />
+    <Culture name="magriag" faction="Easterlings" />
+    <Culture name="ioriag" faction="Easterlings" />
     <Culture name="nurniag" faction="Variags" />
     <Culture name="variag" faction="Variags" />
-    <Culture name="talathrim" faction="Variags" />
+    <Culture name="talathrim" faction="Easterlings" />
     <Culture name="adariag" faction="Variags" />
     <Culture name="aitheirim" faction="Variags" />
     <Culture name="andriag" faction="Variags" />
@@ -209,6 +214,8 @@
     <Culture name="khariag" faction="Variags" />
     <Culture name="saroniags" faction="Variags" />
     <Culture name="udriag" faction="Variags" />
+    <Culture name="Aria" faction="Aria" />
+    <Culture name="Asia" faction="Asia" />
   </Heritage>
   <Heritage name="heritage_igath" faction="pinnath">
     <Culture name="ulgath" faction="pinnath" />
@@ -229,10 +236,11 @@
     <Culture name="soriyan" faction="Dunlending Tribes" />
     <Culture name="tedyin" faction="Dunlending Tribes" />
   </Heritage>
-  <Heritage name="heritage_atanatari" faction="Arnor">
+  <Heritage name="heritage_atanatari" faction="Anatolia">
     <Culture name="beorian" faction="Arnor" />
     <Culture name="hadorim" faction="Arnor" />
     <Culture name="haladin" faction="Dale" />
+    <Culture name="Britain" faction="Britain" />
   </Heritage>
   <Heritage name="heritage_lomiquendi" faction="Silvan Elves">
     <Culture name="sindar" faction="Lindon" />
@@ -245,7 +253,7 @@
     <Culture name="laiquendi" faction="Lothlórien" />
     <Culture name="lasgalendrim" faction="Woodland Realm" />
   </Heritage>
-  <Heritage name="heritage_calaquendi" faction="Imladris">
+  <Heritage name="heritage_calaquendi" faction="Alans">
     <Culture name="Default" faction="Imladris" />
     <Culture name="noldor" faction="Imladris" />
     <Culture name="teleri" faction="Lindon" />
@@ -261,14 +269,15 @@
     <Culture name="avari" faction="Silvan Elves" />
     <Culture name="kindi" faction="Silvan Elves" />
     <Culture name="windan" faction="Silvan Elves" />
+    <Culture name="Avars" faction="Avars" />
   </Heritage>
   <Heritage name="heritage_quendi" faction="Lindon">
     <Culture name="nelyar" faction="Lindon" />
     <Culture name="minyar" faction="High Elves" />
     <Culture name="tatyar" faction="Imladris" />
   </Heritage>
-  <Heritage name="heritage_eriadorim" faction="Arnor">
-    <Culture name="breemen" faction="Arnor" />
+  <Heritage name="heritage_eriadorim" faction="Feredrim">
+    <Culture name="breemen" faction="Bree Land" />
     <Culture name="hithaeglirim" faction="Lindon" />
     <Culture name="eriadorim" faction="Lindon" />
     <Culture name="arnoredain" faction="Arnor" />
@@ -303,7 +312,7 @@
     <Culture name="rockcracker_goblin" faction="Goblins" />
   </Heritage>
   <Heritage name="heritage_middle_apysaic" faction="Dunlending Tribes">
-    <Culture name="apysaic" faction="Dunlending Tribes" />
+    <Culture name="apysaic" faction="Haradrim" />
     <Culture name="aukuag" faction="Dunlending Tribes" />
     <Culture name="arani" faction="Dunlending Tribes" />
     <Culture name="darsalai" faction="Dunlending Tribes" />
@@ -311,8 +320,8 @@
     <Culture name="kindilar" faction="Dunlending Tribes" />
     <Culture name="lushek_pust" faction="Dunlending Tribes" />
     <Culture name="old_pust" faction="Dunlending Tribes" />
-    <Culture name="arysisani" faction="Dunlending Tribes" />
-    <Culture name="qarsag" faction="Dunlending Tribes" />
+    <Culture name="arysisani" faction="Haradrim" />
+    <Culture name="qarsag" faction="Haradrim" />
     <Culture name="abrakhanari" faction="Dunlending Tribes" />
     <Culture name="bellakarsag" faction="Dunlending Tribes" />
     <Culture name="danizkarean" faction="Easterling Raiders" />
@@ -352,9 +361,10 @@
     <Culture name="sarominan" faction="Haradrim" />
     <Culture name="saroniags" faction="Haradrim" />
     <Culture name="tedyin" faction="Haradrim" />
+    <Culture name="Sardinians" faction="Sardinians" />
   </Heritage>
   <Heritage name="heritage_hillmen" faction="Rhudaur">
-    <Culture name="hillmen" faction="Rhudaur" />
+    <Culture name="hillmen" faction="Dunlending" />
     <Culture name="rhudauredain" faction="Rhudaur" />
     <Culture name="rhudaurrim" faction="Rhudaur" />
   </Heritage>
@@ -383,7 +393,7 @@
     <Culture name="Default" faction="Anduin-Vale" />
     <Culture name="stoors" faction="Anduin-Vale" />
   </Heritage>
-  <Heritage name="heritage_northron" faction="Rohan">
+  <Heritage name="heritage_northron" faction="Orc Bands">
     <Culture name="northron" faction="Rohan" />
     <Culture name="dalemen" faction="Dale" />
     <Culture name="Default" faction="Orcs Of The North" />
@@ -435,7 +445,7 @@
   <Heritage name="heritage_north_khailuza" faction="Haradrim">
     <Culture name="khailuza" faction="Haradrim" />
   </Heritage>
-  <Heritage name="heritage_north_khailuza" faction="Orcs Of The North">
+  <Heritage name="heritage_north_khailuza" faction="Haradrim">
     <Culture name="khailuza" faction="Haradrim" />
   </Heritage>
   <Heritage name="heritage_tulwangi" faction="Haradrim">
@@ -448,8 +458,9 @@
     <Culture name="tuladunai" faction="Haradrim" />
     <Culture name="tulwany" faction="Haradrim" />
   </Heritage>
-  <Heritage name="heritage_undead" faction="Gundabad">
+  <Heritage name="heritage_undead" faction="Mordor">
     <Culture name="ringwraith" faction="Mordor" />
+    <Culture name="Gundabad" faction="Gundabad" />
   </Heritage>
   <Heritage name="heritage_wastelands" faction="Haradrim">
     <Culture name="wastelands" faction="Haradrim" />
@@ -468,7 +479,7 @@
     <Culture name="pelmag" faction="Easterling Raiders" />
     <Culture name="zimraden" faction="Easterling Raiders" />
   </Heritage>
-  <Heritage name="heritage_south_khailuza" faction="Southron Nomads">
+  <Heritage name="heritage_south_khailuza" faction="Orocarni South">
     <Culture name="anarikean" faction="Southron Nomads" />
     <Culture name="ashanuri" faction="Southron Nomads" />
     <Culture name="bulchyadean" faction="Southron Nomads" />
@@ -506,6 +517,7 @@
     <Culture name="siraynarud" faction="Haradrim" />
     <Culture name="siroyaarna" faction="Haradrim" />
     <Culture name="tyrnak" faction="Haradrim" />
+    <Culture name="Bastarnians" faction="Bastarnians" />
   </Heritage>
   <Heritage name="heritage_troll" faction="Goblin Looters">
     <Culture name="black_troll" faction="Goblin Looters" />
@@ -523,7 +535,7 @@
     <Culture name="womaw" faction="Corsairs" />
     <Culture name="narikyan" faction="Corsairs" />
   </Heritage>
-  <Heritage name="heritage_shayn" faction="Variags">
+  <Heritage name="heritage_shayn" faction="Spahan">
     <Culture name="danak" faction="Khand" />
     <Culture name="lynerian" faction="Khand" />
     <Culture name="ahava" faction="Khand" />
@@ -554,7 +566,7 @@
     <Culture name="sireshnyen" faction="Haradrim" />
     <Culture name="siroyaarna" faction="Haradrim" />
   </Heritage>
-  <Heritage name="heritage_kirani" faction="Easterling Raiders">
+  <Heritage name="heritage_kirani" faction="Makran">
     <Culture name="mulamburil" faction="Khand" />
     <Culture name="sederi" faction="Khand" />
     <Culture name="kirani" faction="Easterling Raiders" />
@@ -565,7 +577,7 @@
     <Culture name="koronandi" faction="Easterling Raiders" />
     <Culture name="usamag" faction="Easterling Raiders" />
   </Heritage>
-  <Heritage name="heritage_magri" faction="Haradrim">
+  <Heritage name="heritage_magri" faction="Angria">
     <Culture name="kuyumag" faction="Haradrim" />
     <Culture name="mag" faction="Umbar" />
     <Culture name="tumag" faction="Haradrim" />
@@ -577,12 +589,13 @@
     <Culture name="muranian" faction="Balchoth" />
     <Culture name="muranhyan" faction="Balchoth" />
     <Culture name="nuarian" faction="Balchoth" />
+    <Culture name="Maurians" faction="Maurians" />
   </Heritage>
-  <Heritage name="heritage_khazad" faction="Khazad-dum">
+  <Heritage name="heritage_khazad" faction="Iron Hills">
     <Culture name="blacklocks" faction="Khazad" />
     <Culture name="blacklocks_nargubraz" faction="Khazad" />
     <Culture name="broadbeams" faction="Khazad-dum" />
-    <Culture name="firebeards" faction="Khazad-dum" />
+    <Culture name="firebeards" faction="Ered" />
     <Culture name="iron_hills" faction="Khazad-dum" />
     <Culture name="ironfists" faction="Khazad-dum" />
     <Culture name="longbeards" faction="Khazad-dum" />
@@ -600,8 +613,9 @@
     <Culture name="firefoot" faction="Erebor" />
     <Culture name="firelock" faction="Erebor" />
     <Culture name="flamebeard" faction="Erebor" />
+    <Culture name="Berbers" faction="Erebor" />
   </Heritage>
-  <Heritage name="heritage_longbeard" faction="Dunlending Tribes">
+  <Heritage name="heritage_longbeard" faction="Langobards">
     <Culture name="broadbeard" faction="Dunlending Tribes" />
     <Culture name="ironbeard" faction="Dunlending Tribes" />
     <Culture name="longfoot" faction="Dunlending Tribes" />
@@ -641,7 +655,7 @@
     <Culture name="stonefist" faction="Easterling Raiders" />
     <Culture name="stonelock" faction="Easterling Raiders" />
   </Heritage>
-  <Heritage name="heritage_mumakani" faction="Haradrim">
+  <Heritage name="heritage_mumakani" faction="Makran">
     <Culture name="akanali" faction="Haradrim" />
     <Culture name="inkamakil" faction="Haradrim" />
     <Culture name="mulamburil" faction="Haradrim" />
@@ -667,7 +681,7 @@
     <Culture name="widurim" faction="Rohan" />
     <Culture name="Rhurim" faction="Rohan" />
   </Heritage>
-  <Heritage name="heritage_geshan" faction="Khand">
+  <Heritage name="heritage_geshan" faction="Spahan">
     <Culture name="dusherae" faction="Khand" />
     <Culture name="geshani" faction="Khand" />
     <Culture name="sharaeke" faction="Khand" />
@@ -675,7 +689,6 @@
   </Heritage>
   <Heritage name="heritage_hathorim" faction="Haradrim">
     <Culture name="hathorim" faction="Haradrim" />
-    <Culture name="Haerim" faction="Haradrim" />
   </Heritage>
   <Heritage name="heritage_sare" faction="Variags">
     <Culture name="sare" faction="Variags" />
