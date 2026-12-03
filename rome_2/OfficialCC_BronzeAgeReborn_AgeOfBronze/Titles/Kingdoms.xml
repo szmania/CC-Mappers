@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Titles>
+  <!--This is to assign MEN-AT-ARMS units based on title key and not owner culture-->
+  <!--Levies do not take part in this!!-->
+  <!--DEFAULT value does not work here, every unit must have a unit key-->
+  <!--title_key = key of the landed title-->
+  <!--Siege units (MenAtArm with siege="true") are EXCLUDED from title XMLs-->
+  <!--They are handled by the faction processing pipeline instead-->
+  <Faction title_key="k_aitolia" name="Kingdom of Aitolia"/>
+  <Faction title_key="k_akkad" name="Kingdom of Akkad"/>
+  <Faction title_key="k_alasiya" name="Kingdom of Alasiya"/>
+  <Faction title_key="k_ammon" name="Kingdom of Ammon"/>
+  <Faction title_key="k_amurru" name="Kingdom of Amurru"/>
+  <Faction title_key="k_anshan" name="Kingdom of Anshan"/>
+  <Faction title_key="k_aram" name="Kingdom of Aram"/>
+  <Faction title_key="k_argolis" name="Kingdom of Argolis"/>
+  <Faction title_key="k_arkadia" name="Kingdom of Arkadia"/>
+  <Faction title_key="k_arrapha" name="Kingdom of Arrapha"/>
+  <Faction title_key="k_arzawa" name="Kingdom of Arzawa">
+    <General key="bro_Arz_Bodyguard"/>
+    <Knights key="bro_Ana_Chariot"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Ana_Neha_Hunters"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Arz_Grecoluwian_Warriors"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Ana_Noble_Sword"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Arz_Sword"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Ana_Sword"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Ana_Tribal_Slingers"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Arz_Foot_Infantry"/>
+    <MenAtArm type="aegean_maceman" key="bro_Ana_Warriors"/>
+    <MenAtArm type="asawira" key="bro_Ana_Levy_Spear"/>
+    <MenAtArm type="axe_and_bow_warrior" key="bro_Sea_Raiders"/>
+    <MenAtArm type="ba_axemen" key="bro_Ana_Archers"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Arz_Medium_Spear"/>
+  </Faction>
+  <Faction title_key="k_assyria" name="Kingdom of Assyria">
+    <General key="bro_Ass_Heavy_Sword"/>
+    <Knights key="bro_Ass_Chariot"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Ass_Levy_Bow"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Ass_Light_Axe"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Ass_Wardogs"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Ass_Heavy_Bow"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Ass_Heavy_Axe"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_AOR_Bab_Slingers"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Ass_Provincial_Infantry"/>
+    <MenAtArm type="aegean_maceman" key="bro_Ass_Levy_Sword"/>
+    <MenAtArm type="asawira" key="bro_Ass_Levy_Spear"/>
+    <MenAtArm type="ba_axemen" key="bro_Ass_Heavy_Spear"/>
+  </Faction>
+  <Faction title_key="k_attika" name="Kingdom of Attika"/>
+  <Faction title_key="k_babylon" name="Kingdom of Babylon">
+    <General key="bro_Bab_Noble_Spear"/>
+    <Knights key="bro_Bab_Chariot_Archers"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Bab_Slingers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Bab_Sut_Axemen"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Bab_Chariot_Raiders"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Bab_Gut_Hillmen"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Bab_Archers"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Bab_Iranian_Warriors"/>
+    <MenAtArm type="asawira" key="bro_Bab_Spearmen"/>
+    <MenAtArm type="ba_axemen" key="bro_Bab_Royal_Sword"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Bab_Sesku_Warriors"/>
+  </Faction>
+  <Faction title_key="k_basan" name="Kingdom of Basan"/>
+  <Faction title_key="k_boetia" name="Kingdom of Boetia"/>
+  <Faction title_key="k_cyclades" name="Kingdom of Cyclades"/>
+  <Faction title_key="k_der" name="Kingdom of Der"/>
+  <Faction title_key="k_dibar" name="Kingdom of Dibar"/>
+  <Faction title_key="k_dilmun" name="Kingdom of Dilmun">
+    <General key="bro_Ara_Guardsmen"/>
+    <Knights key="bro_Ara_Camel_Archers"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Ara_Slingers"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Ara_Dilmun_Axemen"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Ara_Dilmun_Spearmen"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Ara_Archer_Swordsmen"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Ara_Dilmun_Clubmen"/>
+    <MenAtArm type="ba_axemen" key="bro_Ara_Spearmen"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Ara_Tribesmen"/>
+  </Faction>
+  <Faction title_key="k_doria" name="Kingdom of Doria"/>
+  <Faction title_key="k_ebla" name="Kingdom of Ebla"/>
+  <Faction title_key="k_edom" name="Kingdom of Edom"/>
+  <Faction title_key="k_egyptian_oases" name="Kingdom of Egyptian Oases"/>
+  <Faction title_key="k_eighteenth_dynasty" name="Kingdom of Eighteenth Dynasty"/>
+  <Faction title_key="k_eighth_dynasty" name="Kingdom of Eighth Dynasty"/>
+  <Faction title_key="k_ekallatum" name="Kingdom of Ekallatum"/>
+  <Faction title_key="k_eleventh_dynasty" name="Kingdom of Eleventh Dynasty"/>
+  <Faction title_key="k_ellipi" name="Kingdom of Ellipi"/>
+  <Faction title_key="k_emar" name="Kingdom of Emar"/>
+  <Faction title_key="k_eordaia" name="Kingdom of Eordaia"/>
+  <Faction title_key="k_epeiros" name="Kingdom of Epeiros"/>
+  <Faction title_key="k_euboia" name="Kingdom of Euboia"/>
+  <Faction title_key="k_fashion" name="Kingdom of Fashion"/>
+  <Faction title_key="k_fifteenth_dynasty" name="Kingdom of Fifteenth Dynasty"/>
+  <Faction title_key="k_fifth_dynasty" name="Kingdom of Fifth Dynasty"/>
+  <Faction title_key="k_first_dynasty" name="Kingdom of First Dynasty"/>
+  <Faction title_key="k_fourteenth_dynasty" name="Kingdom of Fourteenth Dynasty"/>
+  <Faction title_key="k_fourth_dynasty" name="Kingdom of Fourth Dynasty"/>
+  <Faction title_key="k_gasur" name="Kingdom of Gasur"/>
+  <Faction title_key="k_gutium" name="Kingdom of Gutium"/>
+  <Faction title_key="k_halab" name="Kingdom of Halab"/>
+  <Faction title_key="k_halziatbari" name="Kingdom of Halziatbari"/>
+  <Faction title_key="k_hapalla" name="Kingdom of Hapalla"/>
+  <Faction title_key="k_harran" name="Kingdom of Harran"/>
+  <Faction title_key="k_hattusa" name="Kingdom of Hattusa"/>
+  <Faction title_key="k_hazor" name="Kingdom of Hazor"/>
+  <Faction title_key="k_hebros" name="Kingdom of Hebros"/>
+  <Faction title_key="k_hit" name="Kingdom of Hit"/>
+  <Faction title_key="k_huhnuri" name="Kingdom of Huhnuri"/>
+  <Faction title_key="k_hulana" name="Kingdom of Hulana"/>
+  <Faction title_key="k_hupishna" name="Kingdom of Hupishna"/>
+  <Faction title_key="k_ishuwa" name="Kingdom of Ishuwa"/>
+  <Faction title_key="k_kanesh" name="Kingdom of Kanesh"/>
+  <Faction title_key="k_karkamisha" name="Kingdom of Karkamisha"/>
+  <Faction title_key="k_karkisa" name="Kingdom of Karkisa"/>
+  <Faction title_key="k_katmuhi" name="Kingdom of Katmuhi"/>
+  <Faction title_key="k_khabur" name="Kingdom of Khabur"/>
+  <Faction title_key="k_khalkidike" name="Kingdom of Khalkidike"/>
+  <Faction title_key="k_khersonesos" name="Kingdom of Khersonesos"/>
+  <Faction title_key="k_kizzuwatna" name="Kingdom of Kizzuwatna"/>
+  <Faction title_key="k_kummuhi" name="Kingdom of Kummuhi"/>
+  <Faction title_key="k_kussara" name="Kingdom of Kussara"/>
+  <Faction title_key="k_kuwaliya" name="Kingdom of Kuwaliya"/>
+  <Faction title_key="k_kyllene" name="Kingdom of Kyllene"/>
+  <Faction title_key="k_lakonia" name="Kingdom of Lakonia"/>
+  <Faction title_key="k_lelegia" name="Kingdom of Lelegia"/>
+  <Faction title_key="k_lezpa" name="Kingdom of Lezpa"/>
+  <Faction title_key="k_liyan" name="Kingdom of Liyan"/>
+  <Faction title_key="k_lower_egypt" name="Kingdom of Lower Egypt"/>
+  <Faction title_key="k_lukka" name="Kingdom of Lukka"/>
+  <Faction title_key="k_lullubum" name="Kingdom of Lullubum"/>
+  <Faction title_key="k_lydia" name="Kingdom of Lydia"/>
+  <Faction title_key="k_magan" name="Kingdom of Magan"/>
+  <Faction title_key="k_makedon" name="Kingdom of Makedon"/>
+  <Faction title_key="k_mari" name="Kingdom of Mari"/>
+  <Faction title_key="k_messenia" name="Kingdom of Messenia"/>
+  <Faction title_key="k_minoa" name="Kingdom of Minoa"/>
+  <Faction title_key="k_moab" name="Kingdom of Moab"/>
+  <Faction title_key="k_mukis" name="Kingdom of Mukis"/>
+  <Faction title_key="k_mygdonia" name="Kingdom of Mygdonia"/>
+  <Faction title_key="k_nairi" name="Kingdom of Nairi">
+    <General key="bro_Hay_Noble_Sword"/>
+    <Knights key="bro_Nai_Chariot_Raiders"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Nai_Tribal_Slingers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Hay_Heavy_Archers"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Nai_Archers"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Nai_Large_Shield_Warriors"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Nai_Axe_Warriors"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Hay_Peltasts"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Hay_Clubmen"/>
+    <MenAtArm type="asawira" key="bro_Sub_Armoured_Spear"/>
+    <MenAtArm type="ba_axemen" key="bro_Nai_Noblemen"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Nai_Light_Spear"/>
+  </Faction>
+  <Faction title_key="k_nineteenth_dynasty" name="Kingdom of Nineteenth Dynasty"/>
+  <Faction title_key="k_ninth_dynasty" name="Kingdom of Ninth Dynasty"/>
+  <Faction title_key="k_nuhasse" name="Kingdom of Nuhasse"/>
+  <Faction title_key="k_olympos" name="Kingdom of Olympos"/>
+  <Faction title_key="k_orestis" name="Kingdom of Orestis"/>
+  <Faction title_key="k_pala" name="Kingdom of Pala"/>
+  <Faction title_key="k_pamphylia" name="Kingdom of Pamphylia"/>
+  <Faction title_key="k_phoenicia" name="Kingdom of Phoenicia"/>
+  <Faction title_key="k_pitassi" name="Kingdom of Pitassi"/>
+  <Faction title_key="k_qatna" name="Kingdom of Qatna"/>
+  <Faction title_key="k_qattanun" name="Kingdom of Qattanun"/>
+  <Faction title_key="k_rebu" name="Kingdom of Rebu"/>
+  <Faction title_key="k_red_sea" name="Kingdom of Red Sea"/>
+  <Faction title_key="k_rhodos" name="Kingdom of Rhodos"/>
+  <Faction title_key="k_sallawassa" name="Kingdom of Sallawassa"/>
+  <Faction title_key="k_samaria" name="Kingdom of Samaria"/>
+  <Faction title_key="k_sapaike" name="Kingdom of Sapaike"/>
+  <Faction title_key="k_saranduwa" name="Kingdom of Saranduwa"/>
+  <Faction title_key="k_second_dynasty" name="Kingdom of Second Dynasty"/>
+  <Faction title_key="k_seha" name="Kingdom of Seha"/>
+  <Faction title_key="k_seventeenth_dynasty" name="Kingdom of Seventeenth Dynasty"/>
+  <Faction title_key="k_seventh_dynasty" name="Kingdom of Seventh Dynasty"/>
+  <Faction title_key="k_shubria" name="Kingdom of Shubria"/>
+  <Faction title_key="k_shusharra" name="Kingdom of Shusharra"/>
+  <Faction title_key="k_simurrum" name="Kingdom of Simurrum"/>
+  <Faction title_key="k_sinai" name="Kingdom of Sinai"/>
+  <Faction title_key="k_singara" name="Kingdom of Singara"/>
+  <Faction title_key="k_sitagroi" name="Kingdom of Sitagroi"/>
+  <Faction title_key="k_sixteenth_dynasty" name="Kingdom of Sixteenth Dynasty"/>
+  <Faction title_key="k_sixth_dynasty" name="Kingdom of Sixth Dynasty"/>
+  <Faction title_key="k_sporades" name="Kingdom of Sporades"/>
+  <Faction title_key="k_sumer" name="Kingdom of Sumer"/>
+  <Faction title_key="k_sumu" name="Kingdom of Sumu"/>
+  <Faction title_key="k_susan" name="Kingdom of Susan"/>
+  <Faction title_key="k_tadmor" name="Kingdom of Tadmor"/>
+  <Faction title_key="k_tarhuntassa" name="Kingdom of Tarhuntassa"/>
+  <Faction title_key="k_tehenu" name="Kingdom of Tehenu"/>
+  <Faction title_key="k_tenth_dynasty" name="Kingdom of Tenth Dynasty"/>
+  <Faction title_key="k_thessaly" name="Kingdom of Thessaly"/>
+  <Faction title_key="k_third_dynasty" name="Kingdom of Third Dynasty"/>
+  <Faction title_key="k_thirteenth_dynasty" name="Kingdom of Thirteenth Dynasty"/>
+  <Faction title_key="k_thirtieth_dynasty" name="Kingdom of Thirtieth Dynasty"/>
+  <Faction title_key="k_thirty_first_dynasty" name="Kingdom of Thirty First Dynasty"/>
+  <Faction title_key="k_tuttul" name="Kingdom of Tuttul"/>
+  <Faction title_key="k_twelfth_dynasty" name="Kingdom of Twelfth Dynasty"/>
+  <Faction title_key="k_twentieth_dynasty" name="Kingdom of Twentieth Dynasty"/>
+  <Faction title_key="k_twenty_eighth_dynasty" name="Kingdom of Twenty Eighth Dynasty"/>
+  <Faction title_key="k_twenty_fifth_dynasty" name="Kingdom of Twenty Fifth Dynasty"/>
+  <Faction title_key="k_twenty_first_dynasty" name="Kingdom of Twenty First Dynasty"/>
+  <Faction title_key="k_twenty_fourth_dynasty" name="Kingdom of Twenty Fourth Dynasty"/>
+  <Faction title_key="k_twenty_ninth_dynasty" name="Kingdom of Twenty Ninth Dynasty"/>
+  <Faction title_key="k_twenty_second_dynasty" name="Kingdom of Twenty Second Dynasty"/>
+  <Faction title_key="k_twenty_seventh_dynasty" name="Kingdom of Twenty Seventh Dynasty"/>
+  <Faction title_key="k_twenty_sixth_dynasty" name="Kingdom of Twenty Sixth Dynasty"/>
+  <Faction title_key="k_twenty_third_dynasty" name="Kingdom of Twenty Third Dynasty"/>
+  <Faction title_key="k_ugarit" name="Kingdom of Ugarit">
+    <General key="bro_Canaan_Nobles_Sword"/>
+    <Knights key="bro_Canaan_Chariot"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Mer_Habiru_Archers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Canaan_Slinger"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Canaan_Elite_Infantry_Sword_Jav"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Canaan_Archers"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Canaan_Infantry_Spear"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Canaan_Javelinmen"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Canaan_Armored_Infantry_Sword"/>
+    <MenAtArm type="aegean_maceman" key="bro_Canaan_Shasu_Axe_Jav"/>
+    <MenAtArm type="asawira" key="bro_Canaan_Elite_Chariot"/>
+    <MenAtArm type="ba_axemen" key="bro_Canaan_Levy_Freemen"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Canaan_Hurrian_Spear"/>
+  </Faction>
+  <Faction title_key="k_upper_egypt" name="Kingdom of Upper Egypt"/>
+  <Faction title_key="k_wawat" name="Kingdom of Wawat"/>
+  <Faction title_key="k_wilusa" name="Kingdom of Wilusa"/>
+  <Faction title_key="k_yam" name="Kingdom of Yam"/>
+  <Faction title_key="k_yehudah" name="Kingdom of Yehudah"/>
+  <Faction title_key="k_zalwar" name="Kingdom of Zalwar"/>
+</Titles>

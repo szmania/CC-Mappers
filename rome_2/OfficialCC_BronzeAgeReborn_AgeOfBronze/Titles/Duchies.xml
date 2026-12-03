@@ -1,0 +1,600 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Titles>
+  <!--This is to assign MEN-AT-ARMS units based on title key and not owner culture-->
+  <!--Levies do not take part in this!!-->
+  <!--DEFAULT value does not work here, every unit must have a unit key-->
+  <!--title_key = key of the landed title-->
+  <!--Siege units (MenAtArm with siege="true") are EXCLUDED from title XMLs-->
+  <!--They are handled by the faction processing pipeline instead-->
+  <Faction title_key="d_abattum" name="Duchy of Abattum"/>
+  <Faction title_key="d_abatu" name="Duchy of Abatu"/>
+  <Faction title_key="d_adab" name="Duchy of Adab"/>
+  <Faction title_key="d_adamdun" name="Duchy of Adamdun"/>
+  <Faction title_key="d_adaniya" name="Duchy of Adaniya"/>
+  <Faction title_key="d_aghilasse" name="Duchy of Aghilasse"/>
+  <Faction title_key="d_ahazum" name="Duchy of Ahazum"/>
+  <Faction title_key="d_akash" name="Duchy of Akash"/>
+  <Faction title_key="d_akkad" name="Duchy of Akkad"/>
+  <Faction title_key="d_akkuddu" name="Duchy of Akkuddu"/>
+  <Faction title_key="d_alahsa" name="Duchy of Alahsa"/>
+  <Faction title_key="d_alalakh" name="Duchy of Alalakh"/>
+  <Faction title_key="d_alasiya" name="Duchy of Alasiya"/>
+  <Faction title_key="d_almopia" name="Duchy of Almopia"/>
+  <Faction title_key="d_alos" name="Duchy of Alos"/>
+  <Faction title_key="d_altanna" name="Duchy of Altanna"/>
+  <Faction title_key="d_amadani" name="Duchy of Amadani"/>
+  <Faction title_key="d_amatu" name="Duchy of Amatu"/>
+  <Faction title_key="d_ambara" name="Duchy of Ambara"/>
+  <Faction title_key="d_ambrakia" name="Duchy of Ambrakia"/>
+  <Faction title_key="d_ammonia" name="Duchy of Ammonia"/>
+  <Faction title_key="d_amorite_homeland" name="Duchy of Amorite Homeland"/>
+  <Faction title_key="d_amorosa" name="Duchy of Amorosa"/>
+  <Faction title_key="d_amphaxitis" name="Duchy of Amphaxitis"/>
+  <Faction title_key="d_ampihabi" name="Duchy of Ampihabi"/>
+  <Faction title_key="d_amyron" name="Duchy of Amyron"/>
+  <Faction title_key="d_anat" name="Duchy of Anat"/>
+  <Faction title_key="d_andarig" name="Duchy of Andarig"/>
+  <Faction title_key="d_andjety" name="Duchy of Andjety"/>
+  <Faction title_key="d_ankuwa" name="Duchy of Ankuwa"/>
+  <Faction title_key="d_anshan" name="Duchy of Anshan"/>
+  <Faction title_key="d_antandros" name="Duchy of Antandros"/>
+  <Faction title_key="d_aoos" name="Duchy of Aoos"/>
+  <Faction title_key="d_apak" name="Duchy of Apak"/>
+  <Faction title_key="d_aperantia" name="Duchy of Aperantia"/>
+  <Faction title_key="d_apku" name="Duchy of Apku"/>
+  <Faction title_key="d_aplak" name="Duchy of Aplak"/>
+  <Faction title_key="d_ar" name="Duchy of Ar"/>
+  <Faction title_key="d_arawana" name="Duchy of Arawana"/>
+  <Faction title_key="d_argyas" name="Duchy of Argyas"/>
+  <Faction title_key="d_arinna" name="Duchy of Arinna"/>
+  <Faction title_key="d_arnabani" name="Duchy of Arnabani"/>
+  <Faction title_key="d_aroania" name="Duchy of Aroania"/>
+  <Faction title_key="d_arrapha" name="Duchy of Arrapha"/>
+  <Faction title_key="d_artemisio" name="Duchy of Artemisio"/>
+  <Faction title_key="d_arwada" name="Duchy of Arwada"/>
+  <Faction title_key="d_asbu" name="Duchy of Asbu"/>
+  <Faction title_key="d_ashkalon" name="Duchy of Ashkalon"/>
+  <Faction title_key="d_ashur" name="Duchy of Ashur"/>
+  <Faction title_key="d_aswan" name="Duchy of Aswan"/>
+  <Faction title_key="d_athamania" name="Duchy of Athamania"/>
+  <Faction title_key="d_athens" name="Duchy of Athens"/>
+  <Faction title_key="d_aura" name="Duchy of Aura"/>
+  <Faction title_key="d_azu" name="Duchy of Azu"/>
+  <Faction title_key="d_babylon" name="Duchy of Babylon">
+    <General key="bro_Bab_Noble_Spear"/>
+    <Knights key="bro_Bab_Chariot_Archers"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Bab_Slingers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Bab_Archers"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Bab_Gut_Hillmen"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Bab_Iranian_Warriors"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Bab_Sut_Axemen"/>
+    <MenAtArm type="asawira" key="bro_AOR_Ass_Levy_Spear"/>
+    <MenAtArm type="ba_axemen" key="bro_Bab_Sesku_Warriors"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Bab_Spearmen"/>
+  </Faction>
+  <Faction title_key="d_bagistana" name="Duchy of Bagistana"/>
+  <Faction title_key="d_bahariya_oasis" name="Duchy of Bahariya Oasis"/>
+  <Faction title_key="d_bat" name="Duchy of Bat"/>
+  <Faction title_key="d_bayofbahrain" name="Duchy of Bayofbahrain"/>
+  <Faction title_key="d_berenike" name="Duchy of Berenike"/>
+  <Faction title_key="d_binanu" name="Duchy of Binanu"/>
+  <Faction title_key="d_bisaltia" name="Duchy of Bisaltia"/>
+  <Faction title_key="d_bitadini" name="Duchy of Bitadini"/>
+  <Faction title_key="d_bitbunakki" name="Duchy of Bitbunakki"/>
+  <Faction title_key="d_bitelma" name="Duchy of Bitelma"/>
+  <Faction title_key="d_bityahiri" name="Duchy of Bityahiri"/>
+  <Faction title_key="d_black_ox" name="Duchy of Black Ox"/>
+  <Faction title_key="d_boion" name="Duchy of Boion"/>
+  <Faction title_key="d_brioula" name="Duchy of Brioula"/>
+  <Faction title_key="d_bulbulhum" name="Duchy of Bulbulhum"/>
+  <Faction title_key="d_calf_and_cow" name="Duchy of Calf And Cow"/>
+  <Faction title_key="d_chalkis" name="Duchy of Chalkis"/>
+  <Faction title_key="d_crocodile" name="Duchy of Crocodile"/>
+  <Faction title_key="d_cult_of_aman" name="Duchy of Cult Of Aman"/>
+  <Faction title_key="d_cult_of_ammon" name="Duchy of Cult Of Ammon"/>
+  <Faction title_key="d_cult_of_amun" name="Duchy of Cult Of Amun"/>
+  <Faction title_key="d_cult_of_armazi" name="Duchy of Cult Of Armazi"/>
+  <Faction title_key="d_cult_of_ashur" name="Duchy of Cult Of Ashur"/>
+  <Faction title_key="d_cult_of_astarte" name="Duchy of Cult Of Astarte"/>
+  <Faction title_key="d_cult_of_bendis" name="Duchy of Cult Of Bendis"/>
+  <Faction title_key="d_cult_of_deiwos" name="Duchy of Cult Of Deiwos"/>
+  <Faction title_key="d_cult_of_enlil" name="Duchy of Cult Of Enlil"/>
+  <Faction title_key="d_cult_of_hadad" name="Duchy of Cult Of Hadad"/>
+  <Faction title_key="d_cult_of_harbe" name="Duchy of Cult Of Harbe"/>
+  <Faction title_key="d_cult_of_humban" name="Duchy of Cult Of Humban"/>
+  <Faction title_key="d_cult_of_indra" name="Duchy of Cult Of Indra"/>
+  <Faction title_key="d_cult_of_inshushinak" name="Duchy of Cult Of Inshushinak"/>
+  <Faction title_key="d_cult_of_inzak" name="Duchy of Cult Of Inzak"/>
+  <Faction title_key="d_cult_of_khaldi" name="Duchy of Cult Of Khaldi"/>
+  <Faction title_key="d_cult_of_kubeleya" name="Duchy of Cult Of Kubeleya"/>
+  <Faction title_key="d_cult_of_kura" name="Duchy of Cult Of Kura"/>
+  <Faction title_key="d_cult_of_marduk" name="Duchy of Cult Of Marduk"/>
+  <Faction title_key="d_cult_of_poseidawonos" name="Duchy of Cult Of Poseidawonos"/>
+  <Faction title_key="d_cult_of_tarhunna" name="Duchy of Cult Of Tarhunna"/>
+  <Faction title_key="d_cult_of_tarhunz" name="Duchy of Cult Of Tarhunz"/>
+  <Faction title_key="d_cult_of_teshub" name="Duchy of Cult Of Teshub"/>
+  <Faction title_key="d_cult_of_teteshapi" name="Duchy of Cult Of Teteshapi"/>
+  <Faction title_key="d_cult_of_velchanos" name="Duchy of Cult Of Velchanos"/>
+  <Faction title_key="d_cult_of_yahweh" name="Duchy of Cult Of Yahweh"/>
+  <Faction title_key="d_dakhla_oasis" name="Duchy of Dakhla Oasis"/>
+  <Faction title_key="d_dal" name="Duchy of Dal"/>
+  <Faction title_key="d_dalhu" name="Duchy of Dalhu"/>
+  <Faction title_key="d_damascus_oasis" name="Duchy of Damascus Oasis"/>
+  <Faction title_key="d_dardanos" name="Duchy of Dardanos"/>
+  <Faction title_key="d_dena" name="Duchy of Dena"/>
+  <Faction title_key="d_der" name="Duchy of Der"/>
+  <Faction title_key="d_dibar" name="Duchy of Dibar"/>
+  <Faction title_key="d_dibon" name="Duchy of Dibon"/>
+  <Faction title_key="d_diglat" name="Duchy of Diglat"/>
+  <Faction title_key="d_dinanu" name="Duchy of Dinanu"/>
+  <Faction title_key="d_diniktum" name="Duchy of Diniktum"/>
+  <Faction title_key="d_dodona" name="Duchy of Dodona"/>
+  <Faction title_key="d_dojran" name="Duchy of Dojran"/>
+  <Faction title_key="d_dor" name="Duchy of Dor"/>
+  <Faction title_key="d_dub" name="Duchy of Dub"/>
+  <Faction title_key="d_durnabu" name="Duchy of Durnabu"/>
+  <Faction title_key="d_durpapsukkal" name="Duchy of Durpapsukkal"/>
+  <Faction title_key="d_durtaliti" name="Duchy of Durtaliti"/>
+  <Faction title_key="d_duryakin" name="Duchy of Duryakin"/>
+  <Faction title_key="d_east_cyclades" name="Duchy of East Cyclades"/>
+  <Faction title_key="d_east_sinai" name="Duchy of East Sinai"/>
+  <Faction title_key="d_eastern_harpoon" name="Duchy of Eastern Harpoon"/>
+  <Faction title_key="d_ebeh" name="Duchy of Ebeh"/>
+  <Faction title_key="d_ebla" name="Duchy of Ebla"/>
+  <Faction title_key="d_ekallatum" name="Duchy of Ekallatum"/>
+  <Faction title_key="d_elath" name="Duchy of Elath"/>
+  <Faction title_key="d_eleutherna" name="Duchy of Eleutherna"/>
+  <Faction title_key="d_elimeia" name="Duchy of Elimeia"/>
+  <Faction title_key="d_eluhat" name="Duchy of Eluhat"/>
+  <Faction title_key="d_emar" name="Duchy of Emar"/>
+  <Faction title_key="d_emutbal" name="Duchy of Emutbal"/>
+  <Faction title_key="d_eordaia" name="Duchy of Eordaia"/>
+  <Faction title_key="d_epeiros" name="Duchy of Epeiros"/>
+  <Faction title_key="d_ephyre" name="Duchy of Ephyre"/>
+  <Faction title_key="d_eprayim" name="Duchy of Eprayim"/>
+  <Faction title_key="d_eresh" name="Duchy of Eresh"/>
+  <Faction title_key="d_erigon_source" name="Duchy of Erigon Source"/>
+  <Faction title_key="d_ermione" name="Duchy of Ermione"/>
+  <Faction title_key="d_erymanthos" name="Duchy of Erymanthos"/>
+  <Faction title_key="d_erythras" name="Duchy of Erythras"/>
+  <Faction title_key="d_eshnunna" name="Duchy of Eshnunna"/>
+  <Faction title_key="d_etuti" name="Duchy of Etuti"/>
+  <Faction title_key="d_eurymedon" name="Duchy of Eurymedon"/>
+  <Faction title_key="d_failaka" name="Duchy of Failaka"/>
+  <Faction title_key="d_farafra_oasis" name="Duchy of Farafra Oasis"/>
+  <Faction title_key="d_first_cataract" name="Duchy of First Cataract"/>
+  <Faction title_key="d_foreleg" name="Duchy of Foreleg"/>
+  <Faction title_key="d_foremost_of_the_east" name="Duchy of Foremost Of The East"/>
+  <Faction title_key="d_gasur" name="Duchy of Gasur"/>
+  <Faction title_key="d_gaza" name="Duchy of Gaza"/>
+  <Faction title_key="d_gilad" name="Duchy of Gilad"/>
+  <Faction title_key="d_granikos" name="Duchy of Granikos"/>
+  <Faction title_key="d_great_land" name="Duchy of Great Land"/>
+  <Faction title_key="d_gubla" name="Duchy of Gubla"/>
+  <Faction title_key="d_gulf_of_suez" name="Duchy of Gulf Of Suez"/>
+  <Faction title_key="d_gulfislands" name="Duchy of Gulfislands"/>
+  <Faction title_key="d_gushkin" name="Duchy of Gushkin"/>
+  <Faction title_key="d_habannatu" name="Duchy of Habannatu"/>
+  <Faction title_key="d_habhu" name="Duchy of Habhu"/>
+  <Faction title_key="d_habhutu" name="Duchy of Habhutu"/>
+  <Faction title_key="d_habur" name="Duchy of Habur"/>
+  <Faction title_key="d_haburatum" name="Duchy of Haburatum"/>
+  <Faction title_key="d_halab" name="Duchy of Halab"/>
+  <Faction title_key="d_halabit" name="Duchy of Halabit"/>
+  <Faction title_key="d_halluwa" name="Duchy of Halluwa"/>
+  <Faction title_key="d_halman" name="Duchy of Halman"/>
+  <Faction title_key="d_halpa" name="Duchy of Halpa"/>
+  <Faction title_key="d_halpi" name="Duchy of Halpi"/>
+  <Faction title_key="d_halziatbari" name="Duchy of Halziatbari"/>
+  <Faction title_key="d_haradu" name="Duchy of Haradu"/>
+  <Faction title_key="d_hare" name="Duchy of Hare"/>
+  <Faction title_key="d_harpasos" name="Duchy of Harpasos"/>
+  <Faction title_key="d_harran" name="Duchy of Harran"/>
+  <Faction title_key="d_harshamna" name="Duchy of Harshamna"/>
+  <Faction title_key="d_hartana" name="Duchy of Hartana"/>
+  <Faction title_key="d_hasamu" name="Duchy of Hasamu"/>
+  <Faction title_key="d_hashikkashnawanda" name="Duchy of Hashikkashnawanda"/>
+  <Faction title_key="d_hattusa" name="Duchy of Hattusa"/>
+  <Faction title_key="d_hazabu" name="Duchy of Hazabu"/>
+  <Faction title_key="d_hazazu" name="Duchy of Hazazu"/>
+  <Faction title_key="d_hazor" name="Duchy of Hazor"/>
+  <Faction title_key="d_herakleo" name="Duchy of Herakleo"/>
+  <Faction title_key="d_hermesh" name="Duchy of Hermesh"/>
+  <Faction title_key="d_hesbu" name="Duchy of Hesbu"/>
+  <Faction title_key="d_hestiaiotis" name="Duchy of Hestiaiotis"/>
+  <Faction title_key="d_hili" name="Duchy of Hili"/>
+  <Faction title_key="d_hinduwa" name="Duchy of Hinduwa"/>
+  <Faction title_key="d_hiptuna" name="Duchy of Hiptuna"/>
+  <Faction title_key="d_hit" name="Duchy of Hit"/>
+  <Faction title_key="d_horonayim" name="Duchy of Horonayim"/>
+  <Faction title_key="d_huhnuri" name="Duchy of Huhnuri"/>
+  <Faction title_key="d_hulaya" name="Duchy of Hulaya"/>
+  <Faction title_key="d_humbabitu" name="Duchy of Humbabitu"/>
+  <Faction title_key="d_hupishna" name="Duchy of Hupishna"/>
+  <Faction title_key="d_hurma" name="Duchy of Hurma"/>
+  <Faction title_key="d_hurra" name="Duchy of Hurra"/>
+  <Faction title_key="d_huwalusha" name="Duchy of Huwalusha"/>
+  <Faction title_key="d_ialyssos" name="Duchy of Ialyssos"/>
+  <Faction title_key="d_ibis" name="Duchy of Ibis"/>
+  <Faction title_key="d_ilaniya" name="Duchy of Ilaniya"/>
+  <Faction title_key="d_iolkos" name="Duchy of Iolkos"/>
+  <Faction title_key="d_irfo" name="Duchy of Irfo"/>
+  <Faction title_key="d_ishuwa" name="Duchy of Ishuwa"/>
+  <Faction title_key="d_isin" name="Duchy of Isin"/>
+  <Faction title_key="d_iskakku" name="Duchy of Iskakku"/>
+  <Faction title_key="d_itbirane" name="Duchy of Itbirane"/>
+  <Faction title_key="d_izziya" name="Duchy of Izziya"/>
+  <Faction title_key="d_jackal" name="Duchy of Jackal"/>
+  <Faction title_key="d_jawbas" name="Duchy of Jawbas"/>
+  <Faction title_key="d_jericho" name="Duchy of Jericho"/>
+  <Faction title_key="d_jerusalem" name="Duchy of Jerusalem"/>
+  <Faction title_key="d_kainike" name="Duchy of Kainike"/>
+  <Faction title_key="d_kakmum" name="Duchy of Kakmum"/>
+  <Faction title_key="d_kalabasos" name="Duchy of Kalabasos"/>
+  <Faction title_key="d_kalydon" name="Duchy of Kalydon"/>
+  <Faction title_key="d_kanara" name="Duchy of Kanara"/>
+  <Faction title_key="d_kanatha" name="Duchy of Kanatha"/>
+  <Faction title_key="d_kanesh" name="Duchy of Kanesh"/>
+  <Faction title_key="d_kaprabi" name="Duchy of Kaprabi"/>
+  <Faction title_key="d_karahna" name="Duchy of Karahna"/>
+  <Faction title_key="d_karkamisa" name="Duchy of Karkamisa"/>
+  <Faction title_key="d_karpathos" name="Duchy of Karpathos"/>
+  <Faction title_key="d_karystos" name="Duchy of Karystos"/>
+  <Faction title_key="d_kasiyari" name="Duchy of Kasiyari"/>
+  <Faction title_key="d_kassiya" name="Duchy of Kassiya"/>
+  <Faction title_key="d_kastaraya" name="Duchy of Kastaraya"/>
+  <Faction title_key="d_katmuhi" name="Duchy of Katmuhi"/>
+  <Faction title_key="d_kaunos" name="Duchy of Kaunos"/>
+  <Faction title_key="d_kaystros" name="Duchy of Kaystros"/>
+  <Faction title_key="d_kefalonia" name="Duchy of Kefalonia"/>
+  <Faction title_key="d_kerkyra" name="Duchy of Kerkyra"/>
+  <Faction title_key="d_kerma" name="Duchy of Kerma"/>
+  <Faction title_key="d_khalkidike" name="Duchy of Khalkidike"/>
+  <Faction title_key="d_khanoia" name="Duchy of Khanoia"/>
+  <Faction title_key="d_kharga_oasis" name="Duchy of Kharga Oasis"/>
+  <Faction title_key="d_khersonesos" name="Duchy of Khersonesos"/>
+  <Faction title_key="d_khios" name="Duchy of Khios"/>
+  <Faction title_key="d_khor" name="Duchy of Khor"/>
+  <Faction title_key="d_kilizi" name="Duchy of Kilizi"/>
+  <Faction title_key="d_kipina" name="Duchy of Kipina"/>
+  <Faction title_key="d_kirra" name="Duchy of Kirra"/>
+  <Faction title_key="d_kish" name="Duchy of Kish"/>
+  <Faction title_key="d_kissamos" name="Duchy of Kissamos"/>
+  <Faction title_key="d_knife" name="Duchy of Knife"/>
+  <Faction title_key="d_knossos" name="Duchy of Knossos">
+    <General key="bro_Min_Nobles"/>
+    <Knights key="bro_Min_Hillmen"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Min_Slingers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Min_Marines"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Min_Spear"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Min_Mixed_Sword"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Min_Skirm"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Min_Young_Swordsmen"/>
+    <MenAtArm type="asawira" key="bro_mer_libyan_javelinmen"/>
+    <MenAtArm type="ba_axemen" key="bro_Min_Archers"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Min_Levy_Spear"/>
+  </Faction>
+  <Faction title_key="d_korinthos" name="Duchy of Korinthos"/>
+  <Faction title_key="d_koroneia" name="Duchy of Koroneia"/>
+  <Faction title_key="d_kos" name="Duchy of Kos"/>
+  <Faction title_key="d_kouklia" name="Duchy of Kouklia"/>
+  <Faction title_key="d_kulimmeri" name="Duchy of Kulimmeri"/>
+  <Faction title_key="d_kumanni" name="Duchy of Kumanni"/>
+  <Faction title_key="d_kummuhi" name="Duchy of Kummuhi"/>
+  <Faction title_key="d_kurangun" name="Duchy of Kurangun"/>
+  <Faction title_key="d_kussara" name="Duchy of Kussara"/>
+  <Faction title_key="d_kutha" name="Duchy of Kutha"/>
+  <Faction title_key="d_kuwalapassa" name="Duchy of Kuwalapassa"/>
+  <Faction title_key="d_kydonia" name="Duchy of Kydonia"/>
+  <Faction title_key="d_kyllene" name="Duchy of Kyllene"/>
+  <Faction title_key="d_kythera" name="Duchy of Kythera"/>
+  <Faction title_key="d_laamp_achaian_1" name="Duchy of Laamp Achaian 1"/>
+  <Faction title_key="d_laamp_amorite_1" name="Duchy of Laamp Amorite 1"/>
+  <Faction title_key="d_laamp_amorite_2" name="Duchy of Laamp Amorite 2"/>
+  <Faction title_key="d_laamp_aramean_1" name="Duchy of Laamp Aramean 1"/>
+  <Faction title_key="d_laamp_arzawan_1" name="Duchy of Laamp Arzawan 1"/>
+  <Faction title_key="d_laamp_assyrian_1" name="Duchy of Laamp Assyrian 1"/>
+  <Faction title_key="d_laamp_canaanite_1" name="Duchy of Laamp Canaanite 1"/>
+  <Faction title_key="d_laamp_etruscan_1" name="Duchy of Laamp Etruscan 1"/>
+  <Faction title_key="d_laamp_gutian_1" name="Duchy of Laamp Gutian 1"/>
+  <Faction title_key="d_laamp_harappan_1" name="Duchy of Laamp Harappan 1"/>
+  <Faction title_key="d_laamp_hittite_1" name="Duchy of Laamp Hittite 1"/>
+  <Faction title_key="d_laamp_italian_1" name="Duchy of Laamp Italian 1"/>
+  <Faction title_key="d_laamp_kassite_1" name="Duchy of Laamp Kassite 1"/>
+  <Faction title_key="d_laamp_lower_egyptian_1" name="Duchy of Laamp Lower Egyptian 1"/>
+  <Faction title_key="d_laamp_mitanni_1" name="Duchy of Laamp Mitanni 1"/>
+  <Faction title_key="d_laamp_neferirkare" name="Duchy of Laamp Neferirkare"/>
+  <Faction title_key="d_laamp_phoenician_1" name="Duchy of Laamp Phoenician 1"/>
+  <Faction title_key="d_laamp_proto_hellenic_1" name="Duchy of Laamp Proto Hellenic 1"/>
+  <Faction title_key="d_laamp_proto_iranian_1" name="Duchy of Laamp Proto Iranian 1"/>
+  <Faction title_key="d_laamp_sherden_1" name="Duchy of Laamp Sherden 1"/>
+  <Faction title_key="d_lagash" name="Duchy of Lagash"/>
+  <Faction title_key="d_lahhwiyassi" name="Duchy of Lahhwiyassi"/>
+  <Faction title_key="d_lakish" name="Duchy of Lakish"/>
+  <Faction title_key="d_lakonia" name="Duchy of Lakonia"/>
+  <Faction title_key="d_lalanda" name="Duchy of Lalanda"/>
+  <Faction title_key="d_lamia" name="Duchy of Lamia"/>
+  <Faction title_key="d_lamiya" name="Duchy of Lamiya"/>
+  <Faction title_key="d_land_of_the_bow" name="Duchy of Land Of The Bow"/>
+  <Faction title_key="d_land_of_turquoise" name="Duchy of Land Of Turquoise"/>
+  <Faction title_key="d_larak" name="Duchy of Larak"/>
+  <Faction title_key="d_larissa" name="Duchy of Larissa"/>
+  <Faction title_key="d_larsa" name="Duchy of Larsa"/>
+  <Faction title_key="d_lawazantiya" name="Duchy of Lawazantiya"/>
+  <Faction title_key="d_lebedos" name="Duchy of Lebedos"/>
+  <Faction title_key="d_ledra" name="Duchy of Ledra"/>
+  <Faction title_key="d_lefkas" name="Duchy of Lefkas"/>
+  <Faction title_key="d_lezpa" name="Duchy of Lezpa"/>
+  <Faction title_key="d_lindos" name="Duchy of Lindos"/>
+  <Faction title_key="d_liyan" name="Duchy of Liyan"/>
+  <Faction title_key="d_lokris" name="Duchy of Lokris"/>
+  <Faction title_key="d_loudias" name="Duchy of Loudias"/>
+  <Faction title_key="d_lower_seha" name="Duchy of Lower Seha"/>
+  <Faction title_key="d_lower_sycamore" name="Duchy of Lower Sycamore"/>
+  <Faction title_key="d_lower_viper" name="Duchy of Lower Viper"/>
+  <Faction title_key="d_lower_warmala" name="Duchy of Lower Warmala"/>
+  <Faction title_key="d_lubda" name="Duchy of Lubda"/>
+  <Faction title_key="d_lydia_lykos" name="Duchy of Lydia Lykos"/>
+  <Faction title_key="d_lykos" name="Duchy of Lykos"/>
+  <Faction title_key="d_madaktu" name="Duchy of Madaktu"/>
+  <Faction title_key="d_magnesia" name="Duchy of Magnesia"/>
+  <Faction title_key="d_mahanayim" name="Duchy of Mahanayim"/>
+  <Faction title_key="d_maiandros" name="Duchy of Maiandros"/>
+  <Faction title_key="d_maiszasti" name="Duchy of Maiszasti"/>
+  <Faction title_key="d_malamir" name="Duchy of Malamir"/>
+  <Faction title_key="d_malgum" name="Duchy of Malgum"/>
+  <Faction title_key="d_malidiya" name="Duchy of Malidiya"/>
+  <Faction title_key="d_malluma" name="Duchy of Malluma"/>
+  <Faction title_key="d_mankisum" name="Duchy of Mankisum"/>
+  <Faction title_key="d_marad" name="Duchy of Marad"/>
+  <Faction title_key="d_marasha" name="Duchy of Marasha"/>
+  <Faction title_key="d_mari" name="Duchy of Mari"/>
+  <Faction title_key="d_marishta" name="Duchy of Marishta"/>
+  <Faction title_key="d_marmara" name="Duchy of Marmara"/>
+  <Faction title_key="d_marqasa" name="Duchy of Marqasa"/>
+  <Faction title_key="d_marubishtu" name="Duchy of Marubishtu"/>
+  <Faction title_key="d_mashkanshapir" name="Duchy of Mashkanshapir"/>
+  <Faction title_key="d_medjay" name="Duchy of Medjay"/>
+  <Faction title_key="d_megiddo" name="Duchy of Megiddo"/>
+  <Faction title_key="d_melas" name="Duchy of Melas"/>
+  <Faction title_key="d_meroe" name="Duchy of Meroe"/>
+  <Faction title_key="d_mesene" name="Duchy of Mesene"/>
+  <Faction title_key="d_meturna" name="Duchy of Meturna"/>
+  <Faction title_key="d_millawanda" name="Duchy of Millawanda"/>
+  <Faction title_key="d_min" name="Duchy of Min"/>
+  <Faction title_key="d_mira" name="Duchy of Mira"/>
+  <Faction title_key="d_molossis" name="Duchy of Molossis"/>
+  <Faction title_key="d_mountain_bull" name="Duchy of Mountain Bull"/>
+  <Faction title_key="d_mouth_of_hebros" name="Duchy of Mouth Of Hebros"/>
+  <Faction title_key="d_mouth_of_warmala" name="Duchy of Mouth Of Warmala"/>
+  <Faction title_key="d_mukis" name="Duchy of Mukis"/>
+  <Faction title_key="d_nabada" name="Duchy of Nabada"/>
+  <Faction title_key="d_nabatea" name="Duchy of Nabatea"/>
+  <Faction title_key="d_nagar" name="Duchy of Nagar"/>
+  <Faction title_key="d_nagitu" name="Duchy of Nagitu"/>
+  <Faction title_key="d_namarum" name="Duchy of Namarum"/>
+  <Faction title_key="d_naniziti" name="Duchy of Naniziti"/>
+  <Faction title_key="d_nawar" name="Duchy of Nawar"/>
+  <Faction title_key="d_nazala" name="Duchy of Nazala"/>
+  <Faction title_key="d_nemty" name="Duchy of Nemty"/>
+  <Faction title_key="d_nestos" name="Duchy of Nestos"/>
+  <Faction title_key="d_nikkur" name="Duchy of Nikkur"/>
+  <Faction title_key="d_nikum" name="Duchy of Nikum"/>
+  <Faction title_key="d_nineveh" name="Duchy of Nineveh"/>
+  <Faction title_key="d_nippur" name="Duchy of Nippur"/>
+  <Faction title_key="d_nisutu" name="Duchy of Nisutu"/>
+  <Faction title_key="d_north_cyclades" name="Duchy of North Cyclades"/>
+  <Faction title_key="d_northern_shield" name="Duchy of Northern Shield"/>
+  <Faction title_key="d_oinaidai" name="Duchy of Oinaidai"/>
+  <Faction title_key="d_orchomenos" name="Duchy of Orchomenos"/>
+  <Faction title_key="d_orestis" name="Duchy of Orestis"/>
+  <Faction title_key="d_orontes_source" name="Duchy of Orontes Source"/>
+  <Faction title_key="d_oropos" name="Duchy of Oropos"/>
+  <Faction title_key="d_oryx" name="Duchy of Oryx"/>
+  <Faction title_key="d_pahara" name="Duchy of Pahara"/>
+  <Faction title_key="d_pangaion" name="Duchy of Pangaion"/>
+  <Faction title_key="d_panormos" name="Duchy of Panormos"/>
+  <Faction title_key="d_parauaia" name="Duchy of Parauaia"/>
+  <Faction title_key="d_patara" name="Duchy of Patara"/>
+  <Faction title_key="d_pednelissos" name="Duchy of Pednelissos"/>
+  <Faction title_key="d_perraibia" name="Duchy of Perraibia"/>
+  <Faction title_key="d_petra" name="Duchy of Petra"/>
+  <Faction title_key="d_phaistos" name="Duchy of Phaistos"/>
+  <Faction title_key="d_pharsalos" name="Duchy of Pharsalos"/>
+  <Faction title_key="d_philia" name="Duchy of Philia"/>
+  <Faction title_key="d_pilu" name="Duchy of Pilu"/>
+  <Faction title_key="d_plumed_falcon_of_sopedew" name="Duchy of Plumed Falcon Of Sopedew"/>
+  <Faction title_key="d_poliochne" name="Duchy of Poliochne"/>
+  <Faction title_key="d_prespa" name="Duchy of Prespa"/>
+  <Faction title_key="d_prince_of_the_nord" name="Duchy of Prince Of The Nord"/>
+  <Faction title_key="d_prince_of_the_south" name="Duchy of Prince Of The South"/>
+  <Faction title_key="d_prospering_scepter" name="Duchy of Prospering Scepter"/>
+  <Faction title_key="d_pus" name="Duchy of Pus"/>
+  <Faction title_key="d_pylos" name="Duchy of Pylos"/>
+  <Faction title_key="d_qabra" name="Duchy of Qabra"/>
+  <Faction title_key="d_qadesh" name="Duchy of Qadesh"/>
+  <Faction title_key="d_qamon" name="Duchy of Qamon"/>
+  <Faction title_key="d_qana" name="Duchy of Qana"/>
+  <Faction title_key="d_qarnayim" name="Duchy of Qarnayim"/>
+  <Faction title_key="d_qatan" name="Duchy of Qatan"/>
+  <Faction title_key="d_qatna" name="Duchy of Qatna"/>
+  <Faction title_key="d_qattanun" name="Duchy of Qattanun"/>
+  <Faction title_key="d_qatuma" name="Duchy of Qatuma"/>
+  <Faction title_key="d_qereti" name="Duchy of Qereti"/>
+  <Faction title_key="d_qilissa" name="Duchy of Qilissa"/>
+  <Faction title_key="d_qipanu" name="Duchy of Qipanu"/>
+  <Faction title_key="d_qirbit" name="Duchy of Qirbit"/>
+  <Faction title_key="d_quqahu" name="Duchy of Quqahu"/>
+  <Faction title_key="d_quseir" name="Duchy of Quseir"/>
+  <Faction title_key="d_rabbatammon" name="Duchy of Rabbatammon"/>
+  <Faction title_key="d_rabi" name="Duchy of Rabi"/>
+  <Faction title_key="d_rapiqu" name="Duchy of Rapiqu"/>
+  <Faction title_key="d_rapsu" name="Duchy of Rapsu"/>
+  <Faction title_key="d_raqqat" name="Duchy of Raqqat"/>
+  <Faction title_key="d_razanma" name="Duchy of Razanma"/>
+  <Faction title_key="d_rialonsa" name="Duchy of Rialonsa"/>
+  <Faction title_key="d_saaru" name="Duchy of Saaru"/>
+  <Faction title_key="d_saha" name="Duchy of Saha"/>
+  <Faction title_key="d_sahlala" name="Duchy of Sahlala"/>
+  <Faction title_key="d_salahu" name="Duchy of Salahu"/>
+  <Faction title_key="d_sallawassa" name="Duchy of Sallawassa"/>
+  <Faction title_key="d_sallusa" name="Duchy of Sallusa"/>
+  <Faction title_key="d_samalla" name="Duchy of Samalla"/>
+  <Faction title_key="d_samaria" name="Duchy of Samaria"/>
+  <Faction title_key="d_samos" name="Duchy of Samos"/>
+  <Faction title_key="d_samura" name="Duchy of Samura"/>
+  <Faction title_key="d_sapaike" name="Duchy of Sapaike"/>
+  <Faction title_key="d_saranduwa" name="Duchy of Saranduwa"/>
+  <Faction title_key="d_sare" name="Duchy of Sare"/>
+  <Faction title_key="d_sarugu" name="Duchy of Sarugu"/>
+  <Faction title_key="d_sceptre" name="Duchy of Sceptre"/>
+  <Faction title_key="d_sekhaat" name="Duchy of Sekhaat"/>
+  <Faction title_key="d_semna" name="Duchy of Semna"/>
+  <Faction title_key="d_set" name="Duchy of Set"/>
+  <Faction title_key="d_shalatiwara" name="Duchy of Shalatiwara"/>
+  <Faction title_key="d_shamuha" name="Duchy of Shamuha"/>
+  <Faction title_key="d_shapinuwa" name="Duchy of Shapinuwa"/>
+  <Faction title_key="d_shappiduwa" name="Duchy of Shappiduwa"/>
+  <Faction title_key="d_shashrum" name="Duchy of Shashrum"/>
+  <Faction title_key="d_sherigga" name="Duchy of Sherigga"/>
+  <Faction title_key="d_shinnuwanda" name="Duchy of Shinnuwanda"/>
+  <Faction title_key="d_shinuwa" name="Duchy of Shinuwa"/>
+  <Faction title_key="d_shrine" name="Duchy of Shrine"/>
+  <Faction title_key="d_shub" name="Duchy of Shub"/>
+  <Faction title_key="d_shurudhum" name="Duchy of Shurudhum"/>
+  <Faction title_key="d_sidon" name="Duchy of Sidon"/>
+  <Faction title_key="d_sigata" name="Duchy of Sigata"/>
+  <Faction title_key="d_siimme" name="Duchy of Siimme"/>
+  <Faction title_key="d_silvermountain" name="Duchy of Silvermountain"/>
+  <Faction title_key="d_simanum" name="Duchy of Simanum"/>
+  <Faction title_key="d_simon" name="Duchy of Simon"/>
+  <Faction title_key="d_simudar" name="Duchy of Simudar"/>
+  <Faction title_key="d_simurrum" name="Duchy of Simurrum"/>
+  <Faction title_key="d_sinisri" name="Duchy of Sinisri"/>
+  <Faction title_key="d_sinnu" name="Duchy of Sinnu"/>
+  <Faction title_key="d_sinser" name="Duchy of Sinser"/>
+  <Faction title_key="d_sippar" name="Duchy of Sippar"/>
+  <Faction title_key="d_sirbasani" name="Duchy of Sirbasani"/>
+  <Faction title_key="d_sitagroi" name="Duchy of Sitagroi"/>
+  <Faction title_key="d_sithonia" name="Duchy of Sithonia"/>
+  <Faction title_key="d_siwa" name="Duchy of Siwa"/>
+  <Faction title_key="d_smyrne" name="Duchy of Smyrne"/>
+  <Faction title_key="d_soar" name="Duchy of Soar"/>
+  <Faction title_key="d_south_cyclades" name="Duchy of South Cyclades"/>
+  <Faction title_key="d_south_sinai" name="Duchy of South Sinai"/>
+  <Faction title_key="d_southern_shield" name="Duchy of Southern Shield"/>
+  <Faction title_key="d_sporades" name="Duchy of Sporades"/>
+  <Faction title_key="d_strymon" name="Duchy of Strymon"/>
+  <Faction title_key="d_sudu" name="Duchy of Sudu"/>
+  <Faction title_key="d_suksi" name="Duchy of Suksi"/>
+  <Faction title_key="d_susa" name="Duchy of Susa"/>
+  <Faction title_key="d_susarra" name="Duchy of Susarra"/>
+  <Faction title_key="d_sye" name="Duchy of Sye"/>
+  <Faction title_key="d_tablate" name="Duchy of Tablate"/>
+  <Faction title_key="d_tadmor_oasis" name="Duchy of Tadmor Oasis"/>
+  <Faction title_key="d_taenaron_cape" name="Duchy of Taenaron Cape"/>
+  <Faction title_key="d_tagriatanu" name="Duchy of Tagriatanu"/>
+  <Faction title_key="d_tarhuntassa" name="Duchy of Tarhuntassa"/>
+  <Faction title_key="d_tarsa" name="Duchy of Tarsa"/>
+  <Faction title_key="d_tartara" name="Duchy of Tartara"/>
+  <Faction title_key="d_tarut" name="Duchy of Tarut"/>
+  <Faction title_key="d_tas" name="Duchy of Tas"/>
+  <Faction title_key="d_tavneel" name="Duchy of Tavneel"/>
+  <Faction title_key="d_tawis" name="Duchy of Tawis"/>
+  <Faction title_key="d_tegea" name="Duchy of Tegea"/>
+  <Faction title_key="d_tellabraq" name="Duchy of Tellabraq"/>
+  <Faction title_key="d_terqa" name="Duchy of Terqa"/>
+  <Faction title_key="d_thebes" name="Duchy of Thebes"/>
+  <Faction title_key="d_thessaloniki" name="Duchy of Thessaloniki"/>
+  <Faction title_key="d_throne_of_horus" name="Duchy of Throne Of Horus"/>
+  <Faction title_key="d_thyaira" name="Duchy of Thyaira"/>
+  <Faction title_key="d_thyrea" name="Duchy of Thyrea"/>
+  <Faction title_key="d_tille" name="Duchy of Tille"/>
+  <Faction title_key="d_tilsaabtani" name="Duchy of Tilsaabtani"/>
+  <Faction title_key="d_timsahe" name="Duchy of Timsahe"/>
+  <Faction title_key="d_tiryns" name="Duchy of Tiryns"/>
+  <Faction title_key="d_triphylia" name="Duchy of Triphylia"/>
+  <Faction title_key="d_tuatta" name="Duchy of Tuatta"/>
+  <Faction title_key="d_tuhuppiya" name="Duchy of Tuhuppiya"/>
+  <Faction title_key="d_tuklati" name="Duchy of Tuklati"/>
+  <Faction title_key="d_tummal" name="Duchy of Tummal"/>
+  <Faction title_key="d_tursana" name="Duchy of Tursana"/>
+  <Faction title_key="d_tushan" name="Duchy of Tushan"/>
+  <Faction title_key="d_tuttul" name="Duchy of Tuttul"/>
+  <Faction title_key="d_two_gods" name="Duchy of Two Gods"/>
+  <Faction title_key="d_two_scepters" name="Duchy of Two Scepters"/>
+  <Faction title_key="d_tymphaia" name="Duchy of Tymphaia"/>
+  <Faction title_key="d_tyre" name="Duchy of Tyre"/>
+  <Faction title_key="d_uda" name="Duchy of Uda"/>
+  <Faction title_key="d_ugarit" name="Duchy of Ugarit">
+    <General key="bro_Canaan_Nobles_Sword"/>
+    <Knights key="bro_Canaan_Chariot"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Canaan_Archers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Mer_Habiru_Spearmen"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Canaan_Shasu_Axe_Jav"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Canaan_Infantry_Spear"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Canaan_Equipped_Troops_Spear"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Mer_Habiru_Archers"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Canaan_Armored_Infantry_Sword"/>
+    <MenAtArm type="aegean_maceman" key="bro_Canaan_Elite_Infantry_Sword_Jav"/>
+    <MenAtArm type="asawira" key="bro_Canaan_Hurrian_Spear"/>
+    <MenAtArm type="ba_axemen" key="bro_Canaan_Javelinmen"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Canaan_Levy_Freemen"/>
+  </Faction>
+  <Faction title_key="d_ulma" name="Duchy of Ulma"/>
+  <Faction title_key="d_umma" name="Duchy of Umma"/>
+  <Faction title_key="d_ummannar" name="Duchy of Ummannar"/>
+  <Faction title_key="d_upper_horus" name="Duchy of Upper Horus"/>
+  <Faction title_key="d_upper_seha" name="Duchy of Upper Seha"/>
+  <Faction title_key="d_upper_sycamore" name="Duchy of Upper Sycamore"/>
+  <Faction title_key="d_upper_viper" name="Duchy of Upper Viper"/>
+  <Faction title_key="d_upperpurattu" name="Duchy of Upperpurattu"/>
+  <Faction title_key="d_upumu" name="Duchy of Upumu"/>
+  <Faction title_key="d_ur" name="Duchy of Ur"/>
+  <Faction title_key="d_ura" name="Duchy of Ura"/>
+  <Faction title_key="d_urbilum" name="Duchy of Urbilum"/>
+  <Faction title_key="d_urkesh" name="Duchy of Urkesh"/>
+  <Faction title_key="d_urshu" name="Duchy of Urshu"/>
+  <Faction title_key="d_urua" name="Duchy of Urua"/>
+  <Faction title_key="d_uruk" name="Duchy of Uruk"/>
+  <Faction title_key="d_urussa" name="Duchy of Urussa"/>
+  <Faction title_key="d_usala" name="Duchy of Usala"/>
+  <Faction title_key="d_ussuna" name="Duchy of Ussuna"/>
+  <Faction title_key="d_utima" name="Duchy of Utima"/>
+  <Faction title_key="d_uwassa" name="Duchy of Uwassa"/>
+  <Faction title_key="d_viper_mountain" name="Duchy of Viper Mountain"/>
+  <Faction title_key="d_vistonidas" name="Duchy of Vistonidas"/>
+  <Faction title_key="d_volvi" name="Duchy of Volvi"/>
+  <Faction title_key="d_vounous" name="Duchy of Vounous"/>
+  <Faction title_key="d_wadi_hammamat" name="Duchy of Wadi Hammamat"/>
+  <Faction title_key="d_wadjet" name="Duchy of Wadjet"/>
+  <Faction title_key="d_wahshushana" name="Duchy of Wahshushana"/>
+  <Faction title_key="d_waliwanda" name="Duchy of Waliwanda"/>
+  <Faction title_key="d_walma" name="Duchy of Walma"/>
+  <Faction title_key="d_washaniya" name="Duchy of Washaniya"/>
+  <Faction title_key="d_wassukanni" name="Duchy of Wassukanni"/>
+  <Faction title_key="d_west" name="Duchy of West"/>
+  <Faction title_key="d_west_cyclades" name="Duchy of West Cyclades"/>
+  <Faction title_key="d_western_harpoon" name="Duchy of Western Harpoon"/>
+  <Faction title_key="d_white_walls" name="Duchy of White Walls"/>
+  <Faction title_key="d_wibassa" name="Duchy of Wibassa"/>
+  <Faction title_key="d_wilion" name="Duchy of Wilion"/>
+  <Faction title_key="d_wiyanawanda" name="Duchy of Wiyanawanda"/>
+  <Faction title_key="d_wuuru" name="Duchy of Wuuru"/>
+  <Faction title_key="d_yabliya" name="Duchy of Yabliya"/>
+  <Faction title_key="d_yabrudu" name="Duchy of Yabrudu"/>
+  <Faction title_key="d_yamutbal" name="Duchy of Yamutbal"/>
+  <Faction title_key="d_yapo" name="Duchy of Yapo"/>
+  <Faction title_key="d_zabuelu" name="Duchy of Zabuelu"/>
+  <Faction title_key="d_zagmi" name="Duchy of Zagmi"/>
+  <Faction title_key="d_zakros" name="Duchy of Zakros"/>
+  <Faction title_key="d_zalwar" name="Duchy of Zalwar"/>
+  <Faction title_key="d_zamani" name="Duchy of Zamani"/>
+  <Faction title_key="d_zamua" name="Duchy of Zamua"/>
+  <Faction title_key="d_zarhassa" name="Duchy of Zarhassa"/>
+  <Faction title_key="d_zaruna" name="Duchy of Zaruna"/>
+  <Faction title_key="d_zepura" name="Duchy of Zepura"/>
+  <Faction title_key="d_zilittu" name="Duchy of Zilittu"/>
+  <Faction title_key="d_zippasla" name="Duchy of Zippasla"/>
+  <Faction title_key="d_zumarri" name="Duchy of Zumarri"/>
+</Titles>

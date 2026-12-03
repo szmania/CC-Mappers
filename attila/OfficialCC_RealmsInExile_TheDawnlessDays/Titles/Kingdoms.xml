@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Titles>
+  <!--This is to assign MEN-AT-ARMS units based on title key and not owner culture-->
+  <!--Levies do not take part in this!!-->
+  <!--DEFAULT value does not work here, every unit must have a unit key-->
+  <!--title_key = key of the landed title-->
+  <Faction title_key="k_abrakhan" name="Kingdom of Abrakhan"/>
+  <Faction title_key="k_alqualonde" name="Kingdom of Alqualonde"/>
+  <Faction title_key="k_ambason" name="Kingdom of Ambason"/>
+  <Faction title_key="k_amon_lanc" name="Kingdom of Amon Lanc"/>
+  <Faction title_key="k_an_balkumagan" name="Kingdom of An Balkumagan"/>
+  <Faction title_key="k_anarike" name="Kingdom of Anarike"/>
+  <Faction title_key="k_andrast" name="Kingdom of Andrast"/>
+  <Faction title_key="k_anduin_vale" name="Kingdom of Anduin Vale"/>
+  <Faction title_key="k_anfalas" name="Kingdom of Anfalas"/>
+  <Faction title_key="k_angaladh" name="Kingdom of Angaladh"/>
+  <Faction title_key="k_angmar" name="Kingdom of Angmar"/>
+  <Faction title_key="k_anorien" name="Kingdom of Anorien"/>
+  <Faction title_key="k_arne" name="Kingdom of Arne"/>
+  <Faction title_key="k_arthedain" name="Kingdom of Arthedain"/>
+  <Faction title_key="k_arysis" name="Kingdom of Arysis"/>
+  <Faction title_key="k_ashanur" name="Kingdom of Ashanur"/>
+  <Faction title_key="k_aukar" name="Kingdom of Aukar"/>
+  <Faction title_key="k_avatar_of_yom" name="Kingdom of Avatar Of Yom"/>
+  <Faction title_key="k_baraz_lagil" name="Kingdom of Baraz Lagil"/>
+  <Faction title_key="k_barazimab_ul" name="Kingdom of Barazimab Ul"/>
+  <Faction title_key="k_bavors_folk" name="Kingdom of Bavors Folk"/>
+  <Faction title_key="k_belegost" name="Kingdom of Belegost"/>
+  <Faction title_key="k_belfalas" name="Kingdom of Belfalas"/>
+  <Faction title_key="k_bellazen" name="Kingdom of Bellazen"/>
+  <Faction title_key="k_blackflame" name="Kingdom of Blackflame"/>
+  <Faction title_key="k_brownlands" name="Kingdom of Brownlands"/>
+  <Faction title_key="k_bulchyades" name="Kingdom of Bulchyades"/>
+  <Faction title_key="k_bulchyades_marches" name="Kingdom of Bulchyades Marches"/>
+  <Faction title_key="k_buzan" name="Kingdom of Buzan"/>
+  <Faction title_key="k_buzra_dum" name="Kingdom of Buzra Dum"/>
+  <Faction title_key="k_cardolan" name="Kingdom of Cardolan"/>
+  <Faction title_key="k_chelkar" name="Kingdom of Chelkar"/>
+  <Faction title_key="k_chennacatt" name="Kingdom of Chennacatt"/>
+  <Faction title_key="k_cly" name="Kingdom of Cly"/>
+  <Faction title_key="k_codya" name="Kingdom of Codya"/>
+  <Faction title_key="k_dale" name="Kingdom of Dale">
+    <General key="dale_vineland_guard_sword"/>
+    <Knights key="dale_northmen_scouts"/>
+    <MenAtArm type="abrazanim_halberdiers" key="dale_vineland_watchmen"/>
+    <MenAtArm type="abrazanim_legion" key="dale_dalian_defenders"/>
+    <MenAtArm type="abrazanim_warbows" key="dale_brand"/>
+    <MenAtArm type="adunaim_armsmen" key="dale_laketown_guards"/>
+    <MenAtArm type="akritai" key="dale_rhovanion_rangers"/>
+    <MenAtArm type="ambason_archers" key="dale_bardings"/>
+    <MenAtArm type="ancient_charioteers" key="dale_supply_wagon"/>
+    <MenAtArm type="angmarim_archers" key="dale_laketown_guard_bowmen"/>
+  </Faction>
+  <Faction title_key="k_dark_lord" name="Kingdom of Dark Lord"/>
+  <Faction title_key="k_darsalan" name="Kingdom of Darsalan"/>
+  <Faction title_key="k_desolation" name="Kingdom of Desolation"/>
+  <Faction title_key="k_donan_eastern_kingdom" name="Kingdom of Donan Eastern Kingdom"/>
+  <Faction title_key="k_donan_western_kingdom" name="Kingdom of Donan Western Kingdom"/>
+  <Faction title_key="k_doriath" name="Kingdom of Doriath"/>
+  <Faction title_key="k_dorwinion" name="Kingdom of Dorwinion">
+    <General key="dor_avari_warriors"/>
+    <Knights key="dale_supply_wagon"/>
+    <MenAtArm type="abrazanim_halberdiers" key="dor_dorwinion_vinter_guard"/>
+    <MenAtArm type="abrazanim_legion" key="dor_dorwinion_Infantry"/>
+    <MenAtArm type="abrazanim_warbows" key="dor_dorwinion_crossbow"/>
+    <MenAtArm type="adunaim_armsmen" key="dor_vineland_men_at_arms"/>
+    <MenAtArm type="akritai" key="dor_vineland_yardpatrollers"/>
+    <MenAtArm type="ambason_archers" key="dale_avari_wanderers"/>
+    <MenAtArm type="ambason_royal_guard" key="dor_dorwinion_spearguard"/>
+  </Faction>
+  <Faction title_key="k_dragon_knights" name="Kingdom of Dragon Knights"/>
+  <Faction title_key="k_drel" name="Kingdom of Drel"/>
+  <Faction title_key="k_druwaith" name="Kingdom of Druwaith"/>
+  <Faction title_key="k_dunland" name="Kingdom of Dunland"/>
+  <Faction title_key="k_dunlandfells" name="Kingdom of Dunlandfells"/>
+  <Faction title_key="k_durins_dummy" name="Kingdom of Durins Dummy"/>
+  <Faction title_key="k_durins_folk" name="Kingdom of Durins Folk"/>
+  <Faction title_key="k_dushera" name="Kingdom of Dushera"/>
+  <Faction title_key="k_dwalins_folk" name="Kingdom of Dwalins Folk"/>
+  <Faction title_key="k_eastern_white_mountains" name="Kingdom of Eastern White Mountains"/>
+  <Faction title_key="k_edhellond" name="Kingdom of Edhellond"/>
+  <Faction title_key="k_ehwathrumavuld" name="Kingdom of Ehwathrumavuld"/>
+  <Faction title_key="k_enedhwaith" name="Kingdom of Enedhwaith"/>
+  <Faction title_key="k_eotheod" name="Kingdom of Eotheod"/>
+  <Faction title_key="k_erebor" name="Kingdom of Erebor">
+    <General key="ere_baruk_guard"/>
+    <Knights key="ere_merc_cav"/>
+    <MenAtArm type="abrazanim_halberdiers" key="ere_tomb_wardens"/>
+    <MenAtArm type="abrazanim_legion" key="ere_thorin"/>
+    <MenAtArm type="abrazanim_warbows" key="ere_iron_hill_crossbow"/>
+    <MenAtArm type="adunaim_armsmen" key="ere_gimli"/>
+    <MenAtArm type="adunakhori" key="ere_iron_swordsmen"/>
+    <MenAtArm type="akritai" key="ere_iron_crossbow"/>
+    <MenAtArm type="ambason_archers" key="ere_dwarven_ranged_travellers"/>
+    <MenAtArm type="ambason_royal_guard" key="ere_halberdiers"/>
+    <MenAtArm type="ancient_charioteers" key="ere_supply_wagon"/>
+    <MenAtArm type="angmar_ironclaws" key="ere_miners"/>
+    <MenAtArm type="angmarim_archers" key="ere_axe_throwers"/>
+  </Faction>
+  <Faction title_key="k_eredrim" name="Kingdom of Eredrim"/>
+  <Faction title_key="k_eregion" name="Kingdom of Eregion">
+    <General key="exe_ereg_ost-in-edhil_defenders"/>
+    <Knights key="exe_ereg_supply_wagon"/>
+    <MenAtArm type="abrazanim_halberdiers" key="exe_ereg_hollin_pike_infantry"/>
+    <MenAtArm type="abrazanim_legion" key="exe_ereg_onager"/>
+    <MenAtArm type="abrazanim_warbows" key="exe_ereg_mirdain_remnants"/>
+    <MenAtArm type="adunaim_armsmen" key="exe_ereg_ost-in-edhil_mounted_guard"/>
+  </Faction>
+  <Faction title_key="k_fashion" name="Kingdom of Fashion"/>
+  <Faction title_key="k_feanor_host" name="Kingdom of Feanor Host"/>
+  <Faction title_key="k_felaya" name="Kingdom of Felaya"/>
+  <Faction title_key="k_forlindon" name="Kingdom of Forlindon"/>
+  <Faction title_key="k_forochel" name="Kingdom of Forochel"/>
+  <Faction title_key="k_gamil_nala" name="Kingdom of Gamil Nala"/>
+  <Faction title_key="k_gan" name="Kingdom of Gan"/>
+  <Faction title_key="k_gimilthani" name="Kingdom of Gimilthani"/>
+  <Faction title_key="k_gondolin" name="Kingdom of Gondolin"/>
+  <Faction title_key="k_gondor_steward" name="Kingdom of Gondor Steward"/>
+  <Faction title_key="k_gorgoroth" name="Kingdom of Gorgoroth"/>
+  <Faction title_key="k_grand_alliance" name="Kingdom of Grand Alliance"/>
+  <Faction title_key="k_grey_mountains" name="Kingdom of Grey Mountains"/>
+  <Faction title_key="k_gundabad" name="Kingdom of Gundabad">
+    <General key="gun_warlords"/>
+    <Knights key="gun_warg_scouts"/>
+    <MenAtArm type="abrazanim_halberdiers" key="gun_heavy_halberds"/>
+    <MenAtArm type="abrazanim_legion" key="gun_goblin_mercenaries"/>
+    <MenAtArm type="abrazanim_warbows" key="gun_tunnel_slaves"/>
+    <MenAtArm type="adunaim_armsmen" key="gun_stalkers"/>
+    <MenAtArm type="adunakhori" key="gun_orc_marauders"/>
+    <MenAtArm type="ancient_charioteers" key="gun_war_trolls_of_gundabad"/>
+    <MenAtArm type="angmar_ironclaws" key="gun_reavers"/>
+  </Faction>
+  <Faction title_key="k_gunduzanda" name="Kingdom of Gunduzanda"/>
+  <Faction title_key="k_gwathlo" name="Kingdom of Gwathlo"/>
+  <Faction title_key="k_harlindon" name="Kingdom of Harlindon"/>
+  <Faction title_key="k_harondor" name="Kingdom of Harondor"/>
+  <Faction title_key="k_harshandatt" name="Kingdom of Harshandatt"/>
+  <Faction title_key="k_haruzan" name="Kingdom of Haruzan"/>
+  <Faction title_key="k_hathor" name="Kingdom of Hathor"/>
+  <Faction title_key="k_heralds_of_darkness" name="Kingdom of Heralds Of Darkness"/>
+  <Faction title_key="k_high_pass" name="Kingdom of High Pass"/>
+  <Faction title_key="k_hithlum" name="Kingdom of Hithlum"/>
+  <Faction title_key="k_holzoreth" name="Kingdom of Holzoreth"/>
+  <Faction title_key="k_imladris" name="Kingdom of Imladris">
+    <General key="exe_iml_loremasters"/>
+    <Knights key="exe_iml_rivendell_longspears"/>
+    <MenAtArm type="abrazanim_halberdiers" key="exe_iml_rivendell_bows"/>
+    <MenAtArm type="abrazanim_legion" key="exe_iml_noldorin_sword_infantry"/>
+  </Faction>
+  <Faction title_key="k_inkamakan" name="Kingdom of Inkamakan"/>
+  <Faction title_key="k_invisible_title" name="Kingdom of Invisible Title"/>
+  <Faction title_key="k_iron_hills" name="Kingdom of Iron Hills">
+    <General key="iro_dain_ironfoot"/>
+    <Knights key="ere_supply_wagon"/>
+    <MenAtArm type="abrazanim_halberdiers" key="iro_fortress_guardians"/>
+    <MenAtArm type="abrazanim_legion" key="ere_ered_mithrin_veterans"/>
+    <MenAtArm type="adunaim_armsmen" key="iro_dwarven_company"/>
+    <MenAtArm type="ambason_royal_guard" key="ere_ballista"/>
+    <MenAtArm type="angmarim_pikemen" key="iro_onager"/>
+  </Faction>
+  <Faction title_key="k_isengard" name="Kingdom of Isengard">
+    <General key="ise_mog"/>
+    <Knights key="ise_supply_wagon"/>
+    <MenAtArm type="abrazanim_halberdiers" key="ise_dunland_tribesmen"/>
+    <MenAtArm type="abrazanim_legion" key="ise_goblinmen_ruffians"/>
+    <MenAtArm type="abrazanim_warbows" key="ise_goblinmen_bows"/>
+    <MenAtArm type="adunaim_armsmen" key="ise_saruman"/>
+    <MenAtArm type="adunakhori" key="ise_halforc_axes"/>
+    <MenAtArm type="akritai" key="ise_bomb_throwers"/>
+    <MenAtArm type="ambason_archers" key="ise_lurtz"/>
+    <MenAtArm type="ambason_royal_guard" key="ise_dunland_horse_raider"/>
+    <MenAtArm type="angmar_ironclaws" key="ise_ugluk"/>
+    <MenAtArm type="angmarim_archers" key="ise_mordor_orc_bowmen"/>
+    <MenAtArm type="angmarim_pikemen" key="ise_ballista"/>
+  </Faction>
+  <Faction title_key="k_isra" name="Kingdom of Isra"/>
+  <Faction title_key="k_ithilien" name="Kingdom of Ithilien"/>
+  <Faction title_key="k_izindizanda_eruhinim" name="Kingdom of Izindizanda Eruhinim"/>
+  <Faction title_key="k_kharadune" name="Kingdom of Kharadune"/>
+  <Faction title_key="k_khazad_dum" name="Kingdom of Khazad Dum"/>
+  <Faction title_key="k_khazad_madur" name="Kingdom of Khazad Madur"/>
+  <Faction title_key="k_kheled_nala" name="Kingdom of Kheled Nala"/>
+  <Faction title_key="k_khy" name="Kingdom of Khy"/>
+  <Faction title_key="k_kibilzahar" name="Kingdom of Kibilzahar"/>
+  <Faction title_key="k_kirmlesra" name="Kingdom of Kirmlesra"/>
+  <Faction title_key="k_koanoz" name="Kingdom of Koanoz"/>
+  <Faction title_key="k_korlea" name="Kingdom of Korlea"/>
+  <Faction title_key="k_koronande" name="Kingdom of Koronande"/>
+  <Faction title_key="k_korul" name="Kingdom of Korul"/>
+  <Faction title_key="k_lamedon" name="Kingdom of Lamedon"/>
+  <Faction title_key="k_langwell" name="Kingdom of Langwell"/>
+  <Faction title_key="k_lasgalen" name="Kingdom of Lasgalen"/>
+  <Faction title_key="k_lebennin" name="Kingdom of Lebennin"/>
+  <Faction title_key="k_logathavuld" name="Kingdom of Logathavuld"/>
+  <Faction title_key="k_lothlorien" name="Kingdom of Lothlorien"/>
+  <Faction title_key="k_lower_khand" name="Kingdom of Lower Khand"/>
+  <Faction title_key="k_lurmsakun" name="Kingdom of Lurmsakun"/>
+  <Faction title_key="k_luzna_dum" name="Kingdom of Luzna Dum"/>
+  <Faction title_key="k_lyneria" name="Kingdom of Lyneria"/>
+  <Faction title_key="k_mablad_dum" name="Kingdom of Mablad Dum"/>
+  <Faction title_key="k_mag" name="Kingdom of Mag"/>
+  <Faction title_key="k_mardruak" name="Kingdom of Mardruak"/>
+  <Faction title_key="k_mejhanir" name="Kingdom of Mejhanir"/>
+  <Faction title_key="k_mirlond" name="Kingdom of Mirlond"/>
+  <Faction title_key="k_mithlond" name="Kingdom of Mithlond"/>
+  <Faction title_key="k_morgul" name="Kingdom of Morgul"/>
+  <Faction title_key="k_mulambur" name="Kingdom of Mulambur"/>
+  <Faction title_key="k_mumakan" name="Kingdom of Mumakan"/>
+  <Faction title_key="k_nafarati" name="Kingdom of Nafarati"/>
+  <Faction title_key="k_namagaluz" name="Kingdom of Namagaluz"/>
+  <Faction title_key="k_narak" name="Kingdom of Narak"/>
+  <Faction title_key="k_nargothrond" name="Kingdom of Nargothrond"/>
+  <Faction title_key="k_nargubraz" name="Kingdom of Nargubraz"/>
+  <Faction title_key="k_nelornieth" name="Kingdom of Nelornieth"/>
+  <Faction title_key="k_nevrast" name="Kingdom of Nevrast"/>
+  <Faction title_key="k_nilulonde" name="Kingdom of Nilulonde"/>
+  <Faction title_key="k_nogrod" name="Kingdom of Nogrod"/>
+  <Faction title_key="k_nurn" name="Kingdom of Nurn"/>
+  <Faction title_key="k_nurunkizdin" name="Kingdom of Nurunkizdin"/>
+  <Faction title_key="k_ossiriand" name="Kingdom of Ossiriand"/>
+  <Faction title_key="k_pel" name="Kingdom of Pel"/>
+  <Faction title_key="k_pelargir" name="Kingdom of Pelargir"/>
+  <Faction title_key="k_pezarsan" name="Kingdom of Pezarsan"/>
+  <Faction title_key="k_pinnath_gelin" name="Kingdom of Pinnath Gelin"/>
+  <Faction title_key="k_poa" name="Kingdom of Poa"/>
+  <Faction title_key="k_putorak" name="Kingdom of Putorak"/>
+  <Faction title_key="k_qarsa" name="Kingdom of Qarsa"/>
+  <Faction title_key="k_raimumahal" name="Kingdom of Raimumahal"/>
+  <Faction title_key="k_raishoul" name="Kingdom of Raishoul"/>
+  <Faction title_key="k_ray" name="Kingdom of Ray"/>
+  <Faction title_key="k_rhovanion" name="Kingdom of Rhovanion"/>
+  <Faction title_key="k_rhudaur" name="Kingdom of Rhudaur">
+    <General key="dun_supply_wagon"/>
+    <Knights key="rhu_corcurian_raiders"/>
+    <MenAtArm type="abrazanim_halberdiers" key="rhu_coldfell_spearband"/>
+    <MenAtArm type="abrazanim_legion" key="rhu_creothean_retainers"/>
+    <MenAtArm type="abrazanim_warbows" key="rhu_ettenmoor_marksmen"/>
+    <MenAtArm type="adunaim_armsmen" key="rhu_weather_hill_scavengers"/>
+    <MenAtArm type="adunakhori" key="rhu_corcurian_axe_hird"/>
+  </Faction>
+  <Faction title_key="k_rohan" name="Kingdom of Rohan">
+    <General key="roh_king_company"/>
+    <Knights key="roh_riders_of_rohan"/>
+    <MenAtArm type="abrazanim_halberdiers" key="roh_meduseld_guard"/>
+    <MenAtArm type="abrazanim_legion" key="roh_mustered_axes"/>
+    <MenAtArm type="abrazanim_warbows" key="roh_erkenbrand"/>
+    <MenAtArm type="adunaim_armsmen" key="roh_golden_hall_guards"/>
+    <MenAtArm type="adunakhori" key="roh_westfold_axemen"/>
+    <MenAtArm type="akritai" key="roh_helmingas"/>
+    <MenAtArm type="ambason_royal_guard" key="roh_supply_barrel"/>
+    <MenAtArm type="ancient_charioteers" key="roh_supply_wagon"/>
+    <MenAtArm type="angmarim_pikemen" key="roh_mustered_spears"/>
+  </Faction>
+  <Faction title_key="k_sacred_isles" name="Kingdom of Sacred Isles"/>
+  <Faction title_key="k_sammar" name="Kingdom of Sammar"/>
+  <Faction title_key="k_saralain" name="Kingdom of Saralain"/>
+  <Faction title_key="k_senga_muta" name="Kingdom of Senga Muta"/>
+  <Faction title_key="k_shire" name="Kingdom of Shire"/>
+  <Faction title_key="k_shulkabbad" name="Kingdom of Shulkabbad"/>
+  <Faction title_key="k_siakan" name="Kingdom of Siakan"/>
+  <Faction title_key="k_sindris_folk" name="Kingdom of Sindris Folk"/>
+  <Faction title_key="k_sirgala" name="Kingdom of Sirgala"/>
+  <Faction title_key="k_soriya" name="Kingdom of Soriya"/>
+  <Faction title_key="k_south_rhovanion" name="Kingdom of South Rhovanion"/>
+  <Faction title_key="k_southern_misties" name="Kingdom of Southern Misties"/>
+  <Faction title_key="k_sumarieth" name="Kingdom of Sumarieth"/>
+  <Faction title_key="k_talilan" name="Kingdom of Talilan"/>
+  <Faction title_key="k_tanturak" name="Kingdom of Tanturak"/>
+  <Faction title_key="k_tanturakusurper" name="Kingdom of Tanturakusurper"/>
+  <Faction title_key="k_tedja" name="Kingdom of Tedja"/>
+  <Faction title_key="k_tedjin" name="Kingdom of Tedjin"/>
+  <Faction title_key="k_the_white_hand" name="Kingdom of The White Hand"/>
+  <Faction title_key="k_thrars_folk" name="Kingdom of Thrars Folk"/>
+  <Faction title_key="k_thulins_folk" name="Kingdom of Thulins Folk"/>
+  <Faction title_key="k_tirion" name="Kingdom of Tirion"/>
+  <Faction title_key="k_tuktan" name="Kingdom of Tuktan"/>
+  <Faction title_key="k_tulwang" name="Kingdom of Tulwang"/>
+  <Faction title_key="k_tumag" name="Kingdom of Tumag"/>
+  <Faction title_key="k_tumunamahal" name="Kingdom of Tumunamahal"/>
+  <Faction title_key="k_umbar" name="Kingdom of Umbar"/>
+  <Faction title_key="k_upper_khand" name="Kingdom of Upper Khand"/>
+  <Faction title_key="k_uris_folk" name="Kingdom of Uris Folk"/>
+  <Faction title_key="k_usakan" name="Kingdom of Usakan"/>
+  <Faction title_key="k_usrievar" name="Kingdom of Usrievar"/>
+  <Faction title_key="k_valimar" name="Kingdom of Valimar"/>
+  <Faction title_key="k_valinor" name="Kingdom of Valinor"/>
+  <Faction title_key="k_wastelands" name="Kingdom of Wastelands"/>
+  <Faction title_key="k_western_white_mountains" name="Kingdom of Western White Mountains"/>
+  <Faction title_key="k_zajantak" name="Kingdom of Zajantak"/>
+  <Faction title_key="k_zimrathani" name="Kingdom of Zimrathani"/>
+</Titles>

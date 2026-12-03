@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Titles>
+  <!--This is to assign MEN-AT-ARMS units based on title key and not owner culture-->
+  <!--Levies do not take part in this!!-->
+  <!--DEFAULT value does not work here, every unit must have a unit key-->
+  <!--title_key = key of the landed title-->
+  <Faction title_key="e_adunaim" name="Empire of Adunaim"/>
+  <Faction title_key="e_anbalkumagan" name="Empire of Anbalkumagan"/>
+  <Faction title_key="e_anduin_vale" name="Empire of Anduin Vale"/>
+  <Faction title_key="e_angmar" name="Empire of Angmar"/>
+  <Faction title_key="e_apysan_empire" name="Empire of Apysan Empire"/>
+  <Faction title_key="e_arnor" name="Empire of Arnor">
+    <General key="gon_trebuchet_mobile"/>
+  </Faction>
+  <Faction title_key="e_arthedain" name="Empire of Arthedain"/>
+  <Faction title_key="e_balchoth" name="Empire of Balchoth">
+    <General key="bal_supply_wagon"/>
+    <MenAtArm type="abrazanim_halberdiers" key="bal_spitter"/>
+    <MenAtArm type="abrazanim_legion" key="bal_onager"/>
+  </Faction>
+  <Faction title_key="e_bavors_folk" name="Empire of Bavors Folk"/>
+  <Faction title_key="e_bellakar" name="Empire of Bellakar"/>
+  <Faction title_key="e_bizaruldum" name="Empire of Bizaruldum"/>
+  <Faction title_key="e_blue_mountains" name="Empire of Blue Mountains"/>
+  <Faction title_key="e_bozisha_miraz" name="Empire of Bozisha Miraz"/>
+  <Faction title_key="e_bozorganush" name="Empire of Bozorganush"/>
+  <Faction title_key="e_calenardhon" name="Empire of Calenardhon"/>
+  <Faction title_key="e_castamir" name="Empire of Castamir"/>
+  <Faction title_key="e_celduin" name="Empire of Celduin"/>
+  <Faction title_key="e_codya" name="Empire of Codya"/>
+  <Faction title_key="e_daen_coentis" name="Empire of Daen Coentis"/>
+  <Faction title_key="e_dale" name="Empire of Dale">
+    <General key="dale_vineland_guard_sword"/>
+    <Knights key="dale_northmen_scouts"/>
+    <MenAtArm type="abrazanim_halberdiers" key="dale_vineland_watchmen"/>
+    <MenAtArm type="abrazanim_legion" key="dale_laketown_guards"/>
+    <MenAtArm type="abrazanim_warbows" key="dale_laketown_guard_bowmen"/>
+    <MenAtArm type="adunaim_armsmen" key="dale_dalian_defenders"/>
+    <MenAtArm type="akritai" key="dale_vineland_yardpatrollers"/>
+    <MenAtArm type="ambason_archers" key="dale_bardings"/>
+    <MenAtArm type="ancient_charioteers" key="dale_supply_wagon"/>
+    <MenAtArm type="angmarim_archers" key="dale_rhovanion_rangers"/>
+  </Faction>
+  <Faction title_key="e_dominion_of_the_sorcerer" name="Empire of Dominion Of The Sorcerer"/>
+  <Faction title_key="e_donan_empire" name="Empire of Donan Empire"/>
+  <Faction title_key="e_dune_sea" name="Empire of Dune Sea"/>
+  <Faction title_key="e_dunland" name="Empire of Dunland"/>
+  <Faction title_key="e_durins_folk" name="Empire of Durins Folk"/>
+  <Faction title_key="e_dwalins_folk" name="Empire of Dwalins Folk"/>
+  <Faction title_key="e_enedhwaith" name="Empire of Enedhwaith"/>
+  <Faction title_key="e_faithful_tedjin" name="Empire of Faithful Tedjin"/>
+  <Faction title_key="e_forodwaith" name="Empire of Forodwaith"/>
+  <Faction title_key="e_golden_realm_rhun" name="Empire of Golden Realm Rhun"/>
+  <Faction title_key="e_gondor" name="Empire of Gondor">
+    <General key="gon_royal_guardians"/>
+    <Knights key="gon_princes_sergeants"/>
+    <MenAtArm type="abrazanim_halberdiers" key="gon_hillmen_of_lamedon"/>
+    <MenAtArm type="abrazanim_legion" key="gon_ringlo_vale_footmen"/>
+    <MenAtArm type="abrazanim_warbows" key="gon_blackroot_archers"/>
+    <MenAtArm type="adunaim_armsmen" key="gon_lossarnach_infantry"/>
+    <MenAtArm type="adunakhori" key="gon_sword_infantry"/>
+    <MenAtArm type="akritai" key="gon_bow_militia"/>
+    <MenAtArm type="ambason_archers" key="gon_heavy_blackroot_archers"/>
+    <MenAtArm type="ambason_royal_guard" key="gon_supply_wagon"/>
+    <MenAtArm type="angmar_ironclaws" key="gon_lossarnach_warriors"/>
+    <MenAtArm type="angmarim_archers" key="gon_faramir"/>
+    <MenAtArm type="angmarim_pikemen" key="gon_onager"/>
+  </Faction>
+  <Faction title_key="e_gondor_steward" name="Empire of Gondor Steward"/>
+  <Faction title_key="e_greenwood" name="Empire of Greenwood"/>
+  <Faction title_key="e_gundabad" name="Empire of Gundabad">
+    <General key="gun_warlords"/>
+    <Knights key="gun_warg_scouts"/>
+    <MenAtArm type="abrazanim_halberdiers" key="gun_heavy_halberds"/>
+    <MenAtArm type="abrazanim_legion" key="gun_goblin_mercenaries"/>
+    <MenAtArm type="abrazanim_warbows" key="gun_tunnel_slaves"/>
+    <MenAtArm type="adunaim_armsmen" key="gun_orc_marauders"/>
+    <MenAtArm type="adunakhori" key="gun_reavers"/>
+    <MenAtArm type="ancient_charioteers" key="gun_war_trolls_of_gundabad"/>
+    <MenAtArm type="angmar_ironclaws" key="gun_barrow_wights"/>
+  </Faction>
+  <Faction title_key="e_haradrim_viceroy" name="Empire of Haradrim Viceroy"/>
+  <Faction title_key="e_haradwaith" name="Empire of Haradwaith"/>
+  <Faction title_key="e_harshandatt" name="Empire of Harshandatt"/>
+  <Faction title_key="e_iron_mountains" name="Empire of Iron Mountains"/>
+  <Faction title_key="e_isengard_unleashed" name="Empire of Isengard Unleashed"/>
+  <Faction title_key="e_jelut" name="Empire of Jelut"/>
+  <Faction title_key="e_khand" name="Empire of Khand"/>
+  <Faction title_key="e_khy" name="Empire of Khy"/>
+  <Faction title_key="e_kinnlai" name="Empire of Kinnlai"/>
+  <Faction title_key="e_laurelindorenan" name="Empire of Laurelindorenan"/>
+  <Faction title_key="e_lindon" name="Empire of Lindon">
+    <General key="exe_lin_remnants_golden_flower"/>
+    <Knights key="exe_lin_telerin_longspears"/>
+    <MenAtArm type="abrazanim_legion" key="exe_lin_telerin_swords"/>
+    <MenAtArm type="abrazanim_warbows" key="exe_lin_noldorin_rangers"/>
+  </Faction>
+  <Faction title_key="e_mag_tumag" name="Empire of Mag Tumag"/>
+  <Faction title_key="e_minister_censor" name="Empire of Minister Censor"/>
+  <Faction title_key="e_minister_chancellor" name="Empire of Minister Chancellor"/>
+  <Faction title_key="e_minister_grand_marshal" name="Empire of Minister Grand Marshal"/>
+  <Faction title_key="e_minister_of_justice" name="Empire of Minister Of Justice"/>
+  <Faction title_key="e_minister_of_personnel" name="Empire of Minister Of Personnel"/>
+  <Faction title_key="e_minister_of_revenue" name="Empire of Minister Of Revenue"/>
+  <Faction title_key="e_minister_of_rites" name="Empire of Minister Of Rites"/>
+  <Faction title_key="e_minister_of_war" name="Empire of Minister Of War"/>
+  <Faction title_key="e_minister_of_works" name="Empire of Minister Of Works"/>
+  <Faction title_key="e_misty_mountains" name="Empire of Misty Mountains"/>
+  <Faction title_key="e_mordor" name="Empire of Mordor">
+    <General key="mor_gothmog"/>
+    <Knights key="mor_the_nine"/>
+    <MenAtArm type="abrazanim_halberdiers" key="mor_guards_of_the_teeth"/>
+    <MenAtArm type="abrazanim_legion" key="mor_othrod"/>
+    <MenAtArm type="abrazanim_warbows" key="mor_mirkwood_trackers"/>
+    <MenAtArm type="adunaim_armsmen" key="mor_morgul_raiders"/>
+    <MenAtArm type="adunakhori" key="mor_morgul_wargs"/>
+    <MenAtArm type="ancient_charioteers" key="mor_supply_wagon"/>
+    <MenAtArm type="angmar_ironclaws" key="mor_uruk_throng"/>
+  </Faction>
+  <Faction title_key="e_mumakan" name="Empire of Mumakan"/>
+  <Faction title_key="e_mumakan_challenger" name="Empire of Mumakan Challenger"/>
+  <Faction title_key="e_narimanush" name="Empire of Narimanush"/>
+  <Faction title_key="e_noldor" name="Empire of Noldor"/>
+  <Faction title_key="e_numenor" name="Empire of Numenor"/>
+  <Faction title_key="e_numenor_colonies" name="Empire of Numenor Colonies"/>
+  <Faction title_key="e_ormal_bay" name="Empire of Ormal Bay"/>
+  <Faction title_key="e_orrostar" name="Empire of Orrostar"/>
+  <Faction title_key="e_penni" name="Empire of Penni"/>
+  <Faction title_key="e_rhovanion" name="Empire of Rhovanion"/>
+  <Faction title_key="e_rhun" name="Empire of Rhun"/>
+  <Faction title_key="e_rostamush" name="Empire of Rostamush"/>
+  <Faction title_key="e_sakal_an_khar" name="Empire of Sakal An Khar"/>
+  <Faction title_key="e_sea_dragon_host" name="Empire of Sea Dragon Host"/>
+  <Faction title_key="e_servants_of_the_dark_flame" name="Empire of Servants Of The Dark Flame"/>
+  <Faction title_key="e_shayn" name="Empire of Shayn"/>
+  <Faction title_key="e_sindris_folk" name="Empire of Sindris Folk"/>
+  <Faction title_key="e_sirayn" name="Empire of Sirayn"/>
+  <Faction title_key="e_sirayn_sikentr" name="Empire of Sirayn Sikentr"/>
+  <Faction title_key="e_szreldor" name="Empire of Szreldor"/>
+  <Faction title_key="e_tamska_anjiru" name="Empire of Tamska Anjiru"/>
+  <Faction title_key="e_tamska_valake" name="Empire of Tamska Valake"/>
+  <Faction title_key="e_tedjin" name="Empire of Tedjin"/>
+  <Faction title_key="e_thani_hazad" name="Empire of Thani Hazad"/>
+  <Faction title_key="e_thon_an_kharlokh" name="Empire of Thon An Kharlokh"/>
+  <Faction title_key="e_thrars_folk" name="Empire of Thrars Folk"/>
+  <Faction title_key="e_thulins_folk" name="Empire of Thulins Folk"/>
+  <Faction title_key="e_umbar" name="Empire of Umbar"/>
+  <Faction title_key="e_unav" name="Empire of Unav"/>
+  <Faction title_key="e_uris_folk" name="Empire of Uris Folk"/>
+  <Faction title_key="e_usakan" name="Empire of Usakan"/>
+  <Faction title_key="e_valinor" name="Empire of Valinor"/>
+  <Faction title_key="e_wainriders" name="Empire of Wainriders"/>
+  <Faction title_key="e_western_yellow_mountains" name="Empire of Western Yellow Mountains"/>
+  <Faction title_key="e_white_mountains" name="Empire of White Mountains"/>
+  <Faction title_key="e_yellow_mountains" name="Empire of Yellow Mountains"/>
+  <Faction title_key="h_amav_host" name="Hegemony of Amav Host"/>
+  <Faction title_key="h_china" name="Hegemony of China"/>
+  <Faction title_key="h_dark_lord" name="Hegemony of Dark Lord"/>
+  <Faction title_key="h_eonwe_host" name="Hegemony of Eonwe Host"/>
+  <Faction title_key="h_harad" name="Hegemony of Harad"/>
+  <Faction title_key="h_mountains" name="Hegemony of Mountains"/>
+  <Faction title_key="h_noldor" name="Hegemony of Noldor"/>
+  <Faction title_key="h_numenor" name="Hegemony of Numenor"/>
+  <Faction title_key="h_numenor_in_exile" name="Hegemony of Numenor In Exile"/>
+  <Faction title_key="h_orc_horde" name="Hegemony of Orc Horde"/>
+  <Faction title_key="h_pharazain" name="Hegemony of Pharazain"/>
+  <Faction title_key="h_reunited_kingdom" name="Hegemony of Reunited Kingdom"/>
+  <Faction title_key="h_rhovanion" name="Hegemony of Rhovanion"/>
+  <Faction title_key="h_utter_south" name="Hegemony of Utter South"/>
+</Titles>

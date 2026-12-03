@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Titles>
+  <!--This is to assign MEN-AT-ARMS units based on title key and not owner culture-->
+  <!--Levies do not take part in this!!-->
+  <!--DEFAULT value does not work here, every unit must have a unit key-->
+  <!--title_key = key of the landed title-->
+  <!--Siege units (MenAtArm with siege="true") are EXCLUDED from title XMLs-->
+  <!--They are handled by the faction processing pipeline instead-->
+  <Faction title_key="e_achaia" name="Empire of Achaia"/>
+  <Faction title_key="e_aegea" name="Empire of Aegea"/>
+  <Faction title_key="e_akkad" name="Empire of Akkad"/>
+  <Faction title_key="e_amurru" name="Empire of Amurru"/>
+  <Faction title_key="e_arabia" name="Empire of Arabia"/>
+  <Faction title_key="e_assuwa" name="Empire of Assuwa"/>
+  <Faction title_key="e_canaan" name="Empire of Canaan"/>
+  <Faction title_key="e_doria" name="Empire of Doria"/>
+  <Faction title_key="e_elam" name="Empire of Elam">
+    <General key="bro_Ela_Sukkal_Infantry"/>
+    <Knights key="bro_Ela_Light_Chariots"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Ela_Archers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Ela_Zag_Infantry"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Ela_Horned_Warriors"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Ela_Palace_Archers"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Ela_Awan_Spear"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Ela_Anshan_Archers"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Ela_Urban_Axemen"/>
+    <MenAtArm type="aegean_maceman" key="bro_Ela_Parz_Hillmen"/>
+    <MenAtArm type="asawira" key="bro_Ass_Levy_Spear"/>
+  </Faction>
+  <Faction title_key="e_hattusa" name="Empire of Hattusa"/>
+  <Faction title_key="e_kemet" name="Empire of Kemet"/>
+  <Faction title_key="e_kush" name="Empire of Kush"/>
+  <Faction title_key="e_libu" name="Empire of Libu"/>
+  <Faction title_key="e_mitanni" name="Empire of Mitanni">
+    <General key="bro_Mit_General_Bodyguard"/>
+    <Knights key="bro_Ela_Light_Chariots"/>
+    <MenAtArm type="accolade_maa_archers" key="bro_Mit_Ashshabu_Archers"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="bro_Mit_Shukulthu_Infantry"/>
+    <MenAtArm type="accolade_maa_lancers" key="bro_Mit_Maryannu_Chariots"/>
+    <MenAtArm type="accolade_maa_outriders" key="bro_Mit_Ashshabu_Levies"/>
+    <MenAtArm type="accolade_maa_pikes" key="bro_Mit_Hurrian_Infantry"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="bro_Canaan_Slinger"/>
+    <MenAtArm type="accolade_maa_vanguards" key="bro_Mit_Alik_Ilku_Infantry"/>
+    <MenAtArm type="aegean_maceman" key="bro_Mit_Dismounted_Maryannu"/>
+    <MenAtArm type="asawira" key="bro_Mit_Syr_Spearmen"/>
+    <MenAtArm type="ba_axemen" key="bro_Mit_Syr_Archers"/>
+    <MenAtArm type="ba_skirmishers" key="bro_Ass_Levy_Spear"/>
+  </Faction>
+  <Faction title_key="e_subartum" name="Empire of Subartum"/>
+  <Faction title_key="e_tyrsenia" name="Empire of Tyrsenia"/>
+</Titles>
