@@ -3,16 +3,16 @@
   <Heritage name="Default" faction="Default">
     <Culture name="Default" faction="Default" />
   </Heritage>
-  <Heritage name="heritage_caucasian" faction="Armenia">
+  <Heritage name="heritage_caucasian" faction="Armenian Nobles">
     <Culture name="abkhaz" faction="Caucasian Rebels" />
     <Culture name="armenian" faction="Armenia" />
     <Culture name="georgian" faction="Colchis" />
     <Culture name="kaitag" faction="Caucasian Rebels" />
     <Culture name="Varinians" faction="Varinians" />
   </Heritage>
-  <Heritage name="heritage_austronesian" faction="Islanders">
+  <Heritage name="heritage_austronesian" faction="Easterners">
     <Culture name="acehnese" faction="Islanders" />
-    <Culture name="amis" faction="Avars" />
+    <Culture name="amis" faction="Islanders" />
     <Culture name="bisayan" faction="Islanders" />
     <Culture name="bugis" faction="Islanders" />
     <Culture name="cham" faction="Islanders" />
@@ -25,42 +25,43 @@
     <Culture name="papuan" faction="Islanders" />
     <Culture name="senoi" faction="Islanders" />
     <Culture name="tagalog" faction="Islanders" />
-    <Culture name="toraja" faction="Mauretania" />
+    <Culture name="toraja" faction="Islanders" />
   </Heritage>
-  <Heritage name="heritage_ancient_greek" faction="Athens">
+  <Heritage name="heritage_ancient_greek" faction="Greek Cities">
     <Culture name="achaian" faction="Achaean Assembly" />
     <Culture name="greco_egyptian" faction="Egypt" />
     <Culture name="greco_socotrian" faction="Athens" />
-    <Culture name="indo_greek" faction="Macedon" />
+    <Culture name="indo_greek" faction="Baktria" />
     <Culture name="macedonian" faction="Macedonian Koinon" />
     <Culture name="old_greek" faction="Magna Graecia" />
     <Culture name="old_macedonian" faction="Macedonia" />
     <Culture name="pontic" faction="Pontic Nobles" />
-    <Culture name="proto_greek" faction="Macedon" />
-    <Culture name="trojan" faction="Roman Republic" />
+    <Culture name="proto_greek" faction="Greek Cities" />
+    <Culture name="trojan" faction="Greek Cities" />
     <Culture name="Caledonians" faction="Caledonians" />
     <Culture name="Lepontii" faction="Lepontii" />
+    <Culture name="Macedon" faction="Macedon" />
     <Culture name="Macedonian Nobles" faction="Macedonian Nobles" />
     <Culture name="Macedonian Rebels" faction="Macedonian Rebels" />
     <Culture name="Makedon" faction="Makedon" />
   </Heritage>
   <Heritage name="heritage_somalian" faction="Saba">
-    <Culture name="afar" faction="Nobatia" />
-    <Culture name="siddi" faction="Nobatia" />
+    <Culture name="afar" faction="Saba" />
+    <Culture name="siddi" faction="Saba" />
     <Culture name="socotrian" faction="Saba" />
-    <Culture name="somali" faction="Mauretania" />
+    <Culture name="somali" faction="Aksum" />
   </Heritage>
-  <Heritage name="heritage_iranian" faction="Persia">
-    <Culture name="afghan" faction="Khorasmii" />
+  <Heritage name="heritage_iranian" faction="The Sassanids">
+    <Culture name="afghan" faction="The Sassanids" />
     <Culture name="alan" faction="Alani" />
-    <Culture name="azeri_hybrid" faction="Caucasian Rebels" />
-    <Culture name="baloch" faction="Persia" />
-    <Culture name="daylamite" faction="Persia" />
-    <Culture name="hindustani_proper" faction="Persia" />
+    <Culture name="azeri_hybrid" faction="The Sassanids" />
+    <Culture name="baloch" faction="The Sassanids" />
+    <Culture name="daylamite" faction="The Sassanids" />
+    <Culture name="hindustani_proper" faction="Vandalic Separatists" />
     <Culture name="khwarezmian" faction="Media" />
-    <Culture name="kurdish" faction="Persia" />
-    <Culture name="kyzylbash" faction="Sakastan" />
-    <Culture name="luri" faction="Persia" />
+    <Culture name="kurdish" faction="The Sassanids" />
+    <Culture name="kyzylbash" faction="The Sassanids" />
+    <Culture name="luri" faction="The Sassanids" />
     <Culture name="mervi" faction="Persia" />
     <Culture name="old_persian" faction="Persia" />
     <Culture name="parsi_hybrid" faction="Eranshahr" />
@@ -79,7 +80,7 @@
     <Culture name="Nervii" faction="Nervii" />
   </Heritage>
   <Heritage name="heritage_ainuic" faction="Varini">
-    <Culture name="ainu" faction="Avaroi" />
+    <Culture name="ainu" faction="Easterners" />
     <Culture name="emishi" faction="Easterners" />
   </Heritage>
   <Heritage name="heritage_akan" faction="Alani">
@@ -112,25 +113,25 @@
     <Culture name="jeruzaleman" faction="Palmyra" />
     <Culture name="khaleeji" faction="Afrighids" />
     <Culture name="kulfoldi" faction="Saracenoi" />
-    <Culture name="lebanese" faction="Saracenoi" />
+    <Culture name="lebanese" faction="Alans" />
     <Culture name="lebanese_hybrid" faction="Africa" />
     <Culture name="levantine" faction="Africa" />
     <Culture name="maghrebi" faction="Africa" />
     <Culture name="mahri" faction="Mauri" />
     <Culture name="moroccan_hybrid" faction="Maurians" />
     <Culture name="oltremare" faction="Africa" />
-    <Culture name="omani" faction="Arabic" />
+    <Culture name="omani" faction="Cenomani" />
     <Culture name="outremer" faction="Africa" />
     <Culture name="palestinian" faction="Palmyra" />
     <Culture name="shirazi" faction="Afrighids" />
-    <Culture name="soqotri" faction="Africa" />
+    <Culture name="soqotri" faction="Saba" />
     <Culture name="syrian" faction="Arabic" />
     <Culture name="tripolitanian_hybrid" faction="Tripolitania" />
     <Culture name="tunisian_hybrid" faction="Arabic" />
     <Culture name="ultramar" faction="Arabic" />
     <Culture name="yemeni" faction="Saba" />
   </Heritage>
-  <Heritage name="heritage_berber" faction="Numidia">
+  <Heritage name="heritage_berber" faction="Berbers">
     <Culture name="algerian_hybrid" faction="Berbers" />
     <Culture name="baranis" faction="Berbers" />
     <Culture name="bari" faction="Berbers" />
@@ -146,30 +147,32 @@
     <Culture name="tunisian_hybrid" faction="Berbers" />
     <Culture name="zaghawa" faction="Berbers" />
     <Culture name="Bracari" faction="Bracari" />
+    <Culture name="Numidia" faction="Numidia" />
   </Heritage>
-  <Heritage name="heritage_central_germanic" faction="Alamans">
-    <Culture name="alsatian" faction="Alamans" />
+  <Heritage name="heritage_central_germanic" faction="Alani">
+    <Culture name="alsatian" faction="Galatia" />
     <Culture name="austrian" faction="Marcomans" />
     <Culture name="bavarian" faction="Aria" />
     <Culture name="bohemian_hybrid" faction="Bohemia" />
-    <Culture name="dutch" faction="Franci" />
+    <Culture name="dutch" faction="Frankish Kingdom" />
     <Culture name="franconian" faction="Alamans" />
     <Culture name="frisian" faction="Frisian Confederation" />
     <Culture name="german" faction="Germanic Rebels" />
     <Culture name="jerusalemer" faction="Germanic Rebels" />
-    <Culture name="kurlander" faction="Aria" />
+    <Culture name="kurlander" faction="Alamans" />
     <Culture name="langobard" faction="Langobards" />
     <Culture name="lothringian" faction="Thuringians" />
     <Culture name="rhinelander" faction="Burgundians" />
-    <Culture name="romansh_hybrid" faction="Aria" />
+    <Culture name="romansh_hybrid" faction="Helvetian Confederation" />
     <Culture name="saxon" faction="Saxons" />
     <Culture name="swabian" faction="Alamans" />
-    <Culture name="swiss" faction="Aria" />
-    <Culture name="swizzar" faction="Aria" />
-    <Culture name="transilsax" faction="Roxolani" />
-    <Culture name="wendish_hybrid" faction="Aria" />
+    <Culture name="swiss" faction="Helvetian Confederation" />
+    <Culture name="swizzar" faction="Helvetian Confederation" />
+    <Culture name="transilsax" faction="Saxons" />
+    <Culture name="wendish_hybrid" faction="Alamans" />
     <Culture name="Frisii" faction="Frisii" />
     <Culture name="Sabines" faction="Sabines" />
+    <Culture name="Saxoni" faction="Saxoni" />
     <Culture name="Tingitana" faction="Tingitana" />
   </Heritage>
   <Heritage name="heritage_frankish" faction="Franci">
@@ -178,16 +181,16 @@
     <Culture name="aquitanian_hybrid" faction="Frankish Kingdom" />
     <Culture name="arpitan" faction="Aquitani" />
     <Culture name="arpitan_hybrid" faction="Italia" />
-    <Culture name="arvorigeg" faction="Aquitani" />
+    <Culture name="arvorigeg" faction="Bretons" />
     <Culture name="bari" faction="Italia" />
     <Culture name="burgundian" faction="Burgundian Separatists" />
     <Culture name="frankish" faction="Franks" />
     <Culture name="french" faction="Frankish Kingdom" />
     <Culture name="gallo" faction="Aquitani" />
     <Culture name="gasmouloi_hybrid" faction="Aquitani" />
-    <Culture name="norman" faction="Danes" />
+    <Culture name="norman" faction="Franks" />
     <Culture name="occitan" faction="Aquitani" />
-    <Culture name="outremer" faction="Frankish Kingdom" />
+    <Culture name="outremer" faction="Franci" />
     <Culture name="rhinelander" faction="Burgundians" />
     <Culture name="romansh_hybrid" faction="Aquitani" />
     <Culture name="swiss" faction="Franks" />
@@ -195,23 +198,23 @@
     <Culture name="walloon" faction="Franks" />
     <Culture name="Burgundii" faction="Burgundii" />
   </Heritage>
-  <Heritage name="heritage_turkic" faction="Avar Rebels">
+  <Heritage name="heritage_turkic" faction="Hunnic Rebels">
     <Culture name="altais" faction="Avar Rebels" />
     <Culture name="anatolian_turkish" faction="Anatolia" />
     <Culture name="astrahan" faction="Hunnic Rebels" />
     <Culture name="avar" faction="Avar Rebels" />
-    <Culture name="azeri" faction="Taurisci" />
-    <Culture name="azeri_hybrid" faction="Taurisci" />
-    <Culture name="bashkir" faction="Taurisci" />
-    <Culture name="basmyl" faction="Taurisci" />
-    <Culture name="bolghar" faction="Taurisci" />
-    <Culture name="chuvash" faction="Taurisci" />
-    <Culture name="crimean" faction="Taurisci" />
-    <Culture name="cuman" faction="Taurisci" />
-    <Culture name="dobrujan" faction="Taurisci" />
+    <Culture name="azeri" faction="Hunnic Rebels" />
+    <Culture name="azeri_hybrid" faction="Hunnic Rebels" />
+    <Culture name="bashkir" faction="Hunnic Rebels" />
+    <Culture name="basmyl" faction="Hunnic Rebels" />
+    <Culture name="bolghar" faction="Hunnic Rebels" />
+    <Culture name="chuvash" faction="Hunnic Rebels" />
+    <Culture name="crimean" faction="Hunnic Rebels" />
+    <Culture name="cuman" faction="Hunnic Rebels" />
+    <Culture name="dobrujan" faction="Hunnic Rebels" />
     <Culture name="ebodal" faction="Avar Rebels" />
     <Culture name="gokturkic" faction="Kök Türük" />
-    <Culture name="hindustani_proper" faction="Vandalic Separatists" />
+    <Culture name="hindustani_proper" faction="Hunnic Rebels" />
     <Culture name="kangar" faction="Avar Rebels" />
     <Culture name="kangchu" faction="Taurisci" />
     <Culture name="karluk" faction="Kök Türük" />
@@ -235,13 +238,13 @@
     <Culture name="turgesh" faction="Hunnic Rebels" />
     <Culture name="turkish" faction="Kök Türük" />
     <Culture name="turkmen" faction="Kök Türük" />
-    <Culture name="uriankhai" faction="Avaroi" />
+    <Culture name="uriankhai" faction="Attila" />
     <Culture name="uyghur" faction="Attila" />
     <Culture name="uzbek" faction="Hunnic Rebels" />
-    <Culture name="wusun" faction="Attila" />
-    <Culture name="xiongnu" faction="Attila" />
-    <Culture name="xueyantuo" faction="Hunnic Rebels" />
-    <Culture name="yueban" faction="Aorsoi" />
+    <Culture name="wusun" faction="Hunnic Rebels" />
+    <Culture name="xiongnu" faction="Hunnic Rebels" />
+    <Culture name="xueyantuo" faction="Attila" />
+    <Culture name="yueban" faction="Attila" />
     <Culture name="yughur" faction="Hunnic Rebels" />
     <Culture name="Aleria" faction="Aleria" />
     <Culture name="Astures" faction="Astures" />
@@ -250,41 +253,41 @@
     <Culture name="Spahan" faction="Spahan" />
     <Culture name="Turones" faction="Turones" />
   </Heritage>
-  <Heritage name="heritage_levantine" faction="Nabatea">
-    <Culture name="ammonite" faction="Nabatea" />
+  <Heritage name="heritage_levantine" faction="Nabataean Nobles">
+    <Culture name="ammonite" faction="Nabataean Secessionists" />
     <Culture name="amoritic" faction="Palmyrene Pretenders" />
     <Culture name="aramean" faction="Asia" />
-    <Culture name="bedu" faction="Saracenoi" />
+    <Culture name="bedu" faction="Arabian Rebels" />
     <Culture name="canaanite" faction="Nabataean Nobles" />
     <Culture name="eblaite" faction="Asia" />
-    <Culture name="edomite" faction="Nabatea" />
-    <Culture name="golanite" faction="Nabatea" />
-    <Culture name="hyksos" faction="Nabatea" />
+    <Culture name="edomite" faction="Nabataean Nobles" />
+    <Culture name="golanite" faction="Nabataean Nobles" />
+    <Culture name="hyksos" faction="Nabataean Nobles" />
     <Culture name="moabite" faction="Asia" />
-    <Culture name="phoenician" faction="Nabatea" />
-    <Culture name="punic" faction="Garamantia" />
+    <Culture name="phoenician" faction="Nabataean Nobles" />
+    <Culture name="punic" faction="Numidian Rebels" />
     <Culture name="sinaian" faction="Asia" />
     <Culture name="Aritim" faction="Aritim" />
+    <Culture name="Garamantia" faction="Garamantia" />
     <Culture name="Hernici" faction="Hernici" />
-    <Culture name="Morini" faction="Morini" />
     <Culture name="Samnites" faction="Samnites" />
   </Heritage>
   <Heritage name="heritage_egyptian" faction="Egypt">
     <Culture name="ancient_egyptian" faction="Egypt" />
     <Culture name="coptic" faction="Egypt" />
     <Culture name="lower_old_egyptian" faction="Egypt" />
-    <Culture name="mu_kedi" faction="Egyptian Secessionists" />
+    <Culture name="mu_kedi" faction="Egypt" />
     <Culture name="neo_egyptian" faction="Egypt" />
     <Culture name="upper_old_egyptian" faction="Egypt" />
-    <Culture name="wahenian" faction="Egyptian Secessionists" />
+    <Culture name="wahenian" faction="Egypt" />
   </Heritage>
   <Heritage name="heritage_iberian" faction="Iberia">
     <Culture name="andalusian" faction="Iberia" />
     <Culture name="aragonese" faction="Iberia" />
-    <Culture name="asturleonese" faction="Suebi" />
+    <Culture name="asturleonese" faction="Iberia" />
     <Culture name="basque" faction="Basques" />
     <Culture name="castilian" faction="Iberia" />
-    <Culture name="catalan" faction="Iberia" />
+    <Culture name="catalan" faction="Banu Ghassan" />
     <Culture name="galician" faction="Iberian Council" />
     <Culture name="portuguese" faction="Iberian Council" />
     <Culture name="suebi" faction="Suebi" />
@@ -293,22 +296,22 @@
     <Culture name="Ambrones" faction="Ambrones" />
     <Culture name="Cadusia" faction="Cadusia" />
     <Culture name="Massilia" faction="Massilia" />
-    <Culture name="Qataban" faction="Iberia" />
+    <Culture name="Qataban" faction="Qataban" />
     <Culture name="Vandali" faction="Vandali" />
     <Culture name="Vandals" faction="Vandals" />
   </Heritage>
-  <Heritage name="heritage_west_germanic" faction="Saxoni">
+  <Heritage name="heritage_west_germanic" faction="Saxons">
     <Culture name="angevin_hybrid" faction="West Germanic Separatists" />
-    <Culture name="anglic" faction="Saxoni" />
+    <Culture name="anglic" faction="Saxons" />
     <Culture name="anglo_saxon" faction="Saxon Separatists" />
     <Culture name="bohemian_hybrid" faction="Bohemia" />
     <Culture name="english" faction="English Rebels" />
-    <Culture name="jerusalemer" faction="Saxoni" />
+    <Culture name="jerusalemer" faction="Saxons" />
     <Culture name="new_english" faction="Angli" />
-    <Culture name="new_english_hybrid" faction="Saxoni" />
+    <Culture name="new_english_hybrid" faction="Saxons" />
     <Culture name="old_saxon" faction="Saxon Separatists" />
     <Culture name="scottish" faction="Scoti" />
-    <Culture name="wendish_hybrid" faction="Venedian Confederation" />
+    <Culture name="wendish_hybrid" faction="Slavic Rebels" />
     <Culture name="Elis" faction="Elis" />
     <Culture name="Western Germanic Rebels" faction="Western Germanic Rebels" />
   </Heritage>
@@ -317,7 +320,7 @@
     <Culture name="danelander" faction="Angli" />
     <Culture name="danish" faction="Danish Separatists" />
     <Culture name="icelandic" faction="North Germanic Separatists" />
-    <Culture name="jerusalemer" faction="Danir" />
+    <Culture name="jerusalemer" faction="Danish Separatists" />
     <Culture name="norse" faction="Danir" />
     <Culture name="norse_gael" faction="North Germanic Separatists" />
     <Culture name="norwegian" faction="North Germanic Separatists" />
@@ -336,10 +339,10 @@
   </Heritage>
   <Heritage name="heritage_old_slavic" faction="Slaves">
     <Culture name="antic" faction="Venedi" />
-    <Culture name="old_slavic" faction="Sclavenoi" />
+    <Culture name="old_slavic" faction="Sclavenians" />
     <Culture name="sclavenic" faction="Sclavenians" />
     <Culture name="venedic" faction="Venedi" />
-    <Culture name="Cantiaci" faction="Sclavenoi" />
+    <Culture name="Cantiaci" faction="Cantiaci" />
     <Culture name="Slavic" faction="Slavic" />
   </Heritage>
   <Heritage name="heritage_byzantine" faction="Byzantion">
@@ -350,35 +353,35 @@
     <Culture name="egyptiote_hybrid" faction="Egypt" />
     <Culture name="gasmouloi_hybrid" faction="Roman Empire" />
     <Culture name="greek" faction="Roman Empire" />
-    <Culture name="griko_hybrid" faction="Athens" />
+    <Culture name="griko_hybrid" faction="Roman Empire" />
     <Culture name="lebanese_hybrid" faction="Arabian Rebels" />
     <Culture name="neapolitan" faction="Italia" />
     <Culture name="neapolitan_hybrid" faction="Greek Rebels" />
-    <Culture name="siculo_norman" faction="Greek Rebels" />
+    <Culture name="siculo_norman" faction="Syracuse" />
     <Culture name="Delmatae" faction="Delmatae" />
     <Culture name="Marcomanni" faction="Marcomanni" />
   </Heritage>
-  <Heritage name="heritage_vlach" faction="Default">
+  <Heritage name="heritage_vlach" faction="Dacia">
     <Culture name="aromanian" faction="Carmania" />
-    <Culture name="dobrujan" faction="Getae" />
+    <Culture name="dobrujan" faction="Dacia" />
     <Culture name="transylvanian" faction="Dacia" />
     <Culture name="vlach" faction="Dacia" />
   </Heritage>
-  <Heritage name="heritage_latin" faction="Roman Empire">
+  <Heritage name="heritage_latin" faction="Italia">
     <Culture name="arpitan_hybrid" faction="Italia" />
     <Culture name="bari" faction="Corsica" />
     <Culture name="cisalpine" faction="Alans" />
     <Culture name="corsican" faction="Corsica" />
     <Culture name="dalmatian" faction="Dalmatian Confederation" />
-    <Culture name="dalmatian_hybrid" faction="Illyrian Rebels" />
-    <Culture name="gasmouloi_hybrid" faction="Corsica" />
+    <Culture name="dalmatian_hybrid" faction="Illyria" />
+    <Culture name="gasmouloi_hybrid" faction="Byzantion" />
     <Culture name="griko_hybrid" faction="Athens" />
     <Culture name="italian" faction="Italian Rebels" />
     <Culture name="ligurian" faction="Ligurian Confederation" />
     <Culture name="lombard" faction="Lombard Separatists" />
     <Culture name="neapolitan" faction="Italia" />
     <Culture name="neapolitan_hybrid" faction="Corsica" />
-    <Culture name="oltremare" faction="Corsica" />
+    <Culture name="oltremare" faction="Italia" />
     <Culture name="romagnol" faction="Italian Rebels" />
     <Culture name="roman" faction="Roman Empire" />
     <Culture name="romansh_hybrid" faction="Raeti" />
@@ -398,13 +401,13 @@
     <Culture name="arvorigeg" faction="Britannia" />
     <Culture name="breton" faction="Bretons" />
     <Culture name="cornish" faction="Britanni" />
-    <Culture name="cumbrian" faction="Britain" />
+    <Culture name="cumbrian" faction="Britanni" />
     <Culture name="dramor" faction="Dumnonii" />
     <Culture name="gallo" faction="Britannia" />
     <Culture name="pictish" faction="Picts" />
     <Culture name="welsh" faction="Welsh Rebels" />
-    <Culture name="Cimbri" faction="Britanni" />
-    <Culture name="Umbri" faction="Britain" />
+    <Culture name="Cimbri" faction="Cimbri" />
+    <Culture name="Umbri" faction="Umbri" />
   </Heritage>
   <Heritage name="heritage_luwian" faction="Lydia">
     <Culture name="arzawan" faction="Carian Rebels" />
@@ -426,15 +429,15 @@
     <Culture name="Tarchuna" faction="Tarchuna" />
   </Heritage>
   <Heritage name="heritage_israelite" faction="Nabatea">
-    <Culture name="ashkenazi" faction="Avar Separatists" />
+    <Culture name="ashkenazi" faction="Nabatea" />
     <Culture name="bavlim" faction="Nabatea" />
     <Culture name="hebrew" faction="Nabatea" />
     <Culture name="kochinim" faction="Eranshahr" />
     <Culture name="kuzarim" faction="Alania" />
-    <Culture name="radhanite" faction="Avar Separatists" />
+    <Culture name="radhanite" faction="Nabatea" />
     <Culture name="sephardi" faction="Kartli" />
   </Heritage>
-  <Heritage name="heritage_indo_aryan" faction="Eranshahr">
+  <Heritage name="heritage_indo_aryan" faction="Taras">
     <Culture name="assamese" faction="Taras" />
     <Culture name="avadhi" faction="Alans" />
     <Culture name="bengali" faction="Taras" />
@@ -446,26 +449,27 @@
     <Culture name="kashmiri" faction="Taras" />
     <Culture name="malvi" faction="Alans" />
     <Culture name="marathi" faction="Taras" />
-    <Culture name="nepali" faction="Taras" />
-    <Culture name="oriya" faction="Taras" />
+    <Culture name="nepali" faction="Persian Empire" />
+    <Culture name="oriya" faction="Persian Empire" />
     <Culture name="parsi_hybrid" faction="Eranshahr" />
-    <Culture name="punjabi" faction="Taras" />
-    <Culture name="rajput" faction="Taras" />
-    <Culture name="siddi" faction="Africa" />
+    <Culture name="punjabi" faction="Persian Empire" />
+    <Culture name="rajput" faction="Persian Empire" />
+    <Culture name="siddi" faction="Carthage" />
     <Culture name="sindhi" faction="Arachosia" />
     <Culture name="sinhala" faction="Alans" />
+    <Culture name="Khorasmii" faction="Khorasmii" />
     <Culture name="Neapolis" faction="Neapolis" />
     <Culture name="Parthia" faction="Parthia" />
   </Heritage>
-  <Heritage name="heritage_syriac" faction="Palmyrene Secessionists">
-    <Culture name="assyrian" faction="Avaroi" />
+  <Heritage name="heritage_syriac" faction="Syracuse">
+    <Culture name="assyrian" faction="Nabatea" />
   </Heritage>
-  <Heritage name="heritage_aegean" faction="Athens">
+  <Heritage name="heritage_aegean" faction="Edetani">
     <Culture name="athamanes" faction="Anteans" />
     <Culture name="cycladic" faction="Ionian League" />
-    <Culture name="dryopes" faction="Sparta" />
+    <Culture name="dryopes" faction="Spartan Gerousia" />
     <Culture name="hektenas" faction="Anteans" />
-    <Culture name="helladic" faction="Athens" />
+    <Culture name="helladic" faction="Athenian Boule" />
     <Culture name="hyades" faction="Anteans" />
     <Culture name="karpathan" faction="Anteans" />
     <Culture name="kranaoi" faction="Anteans" />
@@ -473,40 +477,40 @@
     <Culture name="leleges" faction="Pergamon" />
     <Culture name="minoan" faction="Anteans" />
     <Culture name="telchines" faction="Anteans" />
-    <Culture name="tyrsenian" faction="Italia" />
+    <Culture name="tyrsenian" faction="Roman Empire" />
     <Culture name="Illergetes" faction="Illergetes" />
   </Heritage>
   <Heritage name="heritage_buyeo" faction="Goguryeo">
     <Culture name="baekje" faction="Goguryeo" />
-    <Culture name="balhae" faction="Avars" />
+    <Culture name="balhae" faction="Goguryeo" />
     <Culture name="goguryeo" faction="Gogurioi" />
-    <Culture name="samhan_hybrid" faction="Goguryeo" />
+    <Culture name="samhan_hybrid" faction="Gogurioi" />
     <Culture name="Baleares" faction="Goguryeo" />
     <Culture name="Dahae" faction="Dahae" />
   </Heritage>
-  <Heritage name="heritage_chinese" faction="Persian Empire">
-    <Culture name="bai" faction="Persian Empire" />
+  <Heritage name="heritage_chinese" faction="Persia">
+    <Culture name="bai" faction="Persia" />
     <Culture name="han" faction="Ardhan" />
-    <Culture name="yi" faction="Persian Empire" />
+    <Culture name="yi" faction="Persia" />
   </Heritage>
-  <Heritage name="heritage_east_african" faction="African Rebels">
-    <Culture name="beja" faction="Africa" />
-    <Culture name="beta_israeli" faction="Africa" />
-    <Culture name="daju" faction="Africa" />
+  <Heritage name="heritage_east_african" faction="Aethiopian Rebels">
+    <Culture name="beja" faction="Nobatia" />
+    <Culture name="beta_israeli" faction="Aethiopian Rebels" />
+    <Culture name="daju" faction="Nobatia" />
     <Culture name="ethiopian" faction="Aethiopian Rebels" />
     <Culture name="nubian" faction="Nobatia" />
-    <Culture name="siddi" faction="Africa" />
-    <Culture name="welayta" faction="Africa" />
+    <Culture name="siddi" faction="Aethiopian Rebels" />
+    <Culture name="welayta" faction="Aethiopian Rebels" />
   </Heritage>
   <Heritage name="heritage_west_african" faction="African Rebels">
     <Culture name="bobo" faction="Africa" />
     <Culture name="gur" faction="Africa" />
     <Culture name="malinke" faction="Africa" />
     <Culture name="marka" faction="Africa" />
-    <Culture name="mel" faction="Africa" />
+    <Culture name="mel" faction="African Rebels" />
     <Culture name="Melos" faction="Africa" />
   </Heritage>
-  <Heritage name="heritage_tibetan" faction="Hepthalites">
+  <Heritage name="heritage_tibetan" faction="Turdetani">
     <Culture name="bodpa" faction="Hepthalites" />
     <Culture name="gyalrong" faction="Hepthalites" />
     <Culture name="himalayan" faction="Hepthalites" />
@@ -517,13 +521,13 @@
     <Culture name="tsangpa" faction="Hepthalites" />
     <Culture name="zhangzhung" faction="Hepthalites" />
   </Heritage>
-  <Heritage name="heritage_west_slavic" faction="Sclavenians">
+  <Heritage name="heritage_west_slavic" faction="Sclavenoi">
     <Culture name="bohemian_hybrid" faction="Bohemia" />
     <Culture name="carantanian" faction="Sclavenoi" />
-    <Culture name="czech" faction="Sclavenians" />
+    <Culture name="czech" faction="Sclavenoi" />
     <Culture name="jeruzaleman" faction="Slavic Rebels" />
-    <Culture name="polabian" faction="Sclavenians" />
-    <Culture name="polish" faction="Sclavenians" />
+    <Culture name="polabian" faction="Sclavenoi" />
+    <Culture name="polish" faction="Sclavenoi" />
     <Culture name="pommeranian" faction="Slavic Rebels" />
     <Culture name="slovien" faction="Sclavenoi" />
     <Culture name="wendish_hybrid" faction="Slavic Rebels" />
@@ -532,12 +536,12 @@
   </Heritage>
   <Heritage name="heritage_south_slavic" faction="Triballi">
     <Culture name="bosnian" faction="Sclavenoi" />
-    <Culture name="bulgarian" faction="Sclavenoi" />
+    <Culture name="bulgarian" faction="Aria" />
     <Culture name="croatian" faction="Duchy of Croatia" />
     <Culture name="dalmatian" faction="Dalmatian Confederation" />
     <Culture name="dalmatian_hybrid" faction="Slavic Rebels" />
     <Culture name="jeruzaleman" faction="Slavic Rebels" />
-    <Culture name="serbian" faction="Sclavenians" />
+    <Culture name="serbian" faction="Sclavenoi" />
     <Culture name="slavonian" faction="Sclavenians" />
     <Culture name="Croton" faction="Croton" />
   </Heritage>
@@ -557,7 +561,7 @@
   </Heritage>
   <Heritage name="heritage_burman" faction="Buri">
     <Culture name="burmese" faction="Buri" />
-    <Culture name="kachin" faction="Alans" />
+    <Culture name="kachin" faction="Buri" />
     <Culture name="karen" faction="Buri" />
   </Heritage>
   <Heritage name="heritage_mongolic" faction="Udi">
@@ -570,24 +574,24 @@
     <Culture name="kurykan" faction="Nomadic Rebels" />
     <Culture name="mongol" faction="koutrigoi" />
     <Culture name="naiman" faction="Nomadic Rebels" />
-    <Culture name="new_english_hybrid" faction="Angli" />
+    <Culture name="new_english_hybrid" faction="koutrigoi" />
     <Culture name="oirat" faction="Nomadic Rebels" />
     <Culture name="ongud" faction="Nomadic Rebels" />
-    <Culture name="rouran" faction="Angli" />
+    <Culture name="rouran" faction="koutrigoi" />
     <Culture name="shiwei" faction="Nomadic Rebels" />
     <Culture name="tuvinskaya" faction="Nomadic Rebels" />
     <Culture name="tuyuhun" faction="Nomadic Rebels" />
     <Culture name="xianbei" faction="Angli" />
   </Heritage>
   <Heritage name="heritage_goidelic" faction="Vindelici">
-    <Culture name="coigriche" faction="Vindelici" />
+    <Culture name="coigriche" faction="Kingdom of Ailech" />
     <Culture name="gaelic" faction="Picti" />
     <Culture name="irish" faction="Irish Rebels" />
     <Culture name="norse_gael" faction="Irish Rebels" />
     <Culture name="old_irish" faction="Irish Rebels" />
   </Heritage>
-  <Heritage name="heritage_baltic" faction="Aestii">
-    <Culture name="dnieprian" faction="Aestii" />
+  <Heritage name="heritage_baltic" faction="Balari">
+    <Culture name="dnieprian" faction="Nobatia" />
     <Culture name="kurlander" faction="Aestii" />
     <Culture name="latgalian" faction="Aestii" />
     <Culture name="latysh" faction="Aestii" />
@@ -614,7 +618,6 @@
     <Culture name="volhynian" faction="Slavic Rebels" />
     <Culture name="vyatichian" faction="Slavic Rebels" />
     <Culture name="zapadnorus" faction="Slavic Rebels" />
-    <Culture name="Drangiana" faction="Drangiana" />
     <Culture name="Roxolanians" faction="Roxolanians" />
     <Culture name="Rugians" faction="Rugians" />
     <Culture name="Treverii" faction="Treverii" />
@@ -645,22 +648,21 @@
     <Culture name="galatian" faction="Galatian Rebels" />
     <Culture name="gaulish" faction="Gaul" />
     <Culture name="old_gaulish" faction="Gaul" />
-    <Culture name="Gaetuli" faction="Gaetuli" />
-    <Culture name="Garamantians" faction="Garamantians" />
+    <Culture name="Gaetuli" faction="Gaul" />
   </Heritage>
-  <Heritage name="heritage_dravidian" faction="Eranshahr">
+  <Heritage name="heritage_dravidian" faction="Drangiana">
     <Culture name="gond" faction="Nomadic Rebels" />
     <Culture name="kannada" faction="Nomadic Rebels" />
     <Culture name="parsi_hybrid" faction="Eranshahr" />
-    <Culture name="siddi" faction="African Rebels" />
+    <Culture name="siddi" faction="Eranshahr" />
     <Culture name="tamil" faction="Eranshahr" />
     <Culture name="telugu" faction="Eranshahr" />
   </Heritage>
   <Heritage name="heritage_korean" faction="Goguryeo">
-    <Culture name="goryeo" faction="koutrigoi" />
+    <Culture name="goryeo" faction="Goguryeo" />
     <Culture name="samhan_hybrid" faction="Goguryeo" />
     <Culture name="silla" faction="Goguryeo" />
-    <Culture name="Oretani" faction="Oretani" />
+    <Culture name="Oretani" faction="Goguryeo" />
   </Heritage>
   <Heritage name="heritage_gothic" faction="Gothi">
     <Culture name="gothic" faction="Visigothic Kingdom" />
@@ -674,48 +676,48 @@
   </Heritage>
   <Heritage name="heritage_qiangic" faction="Nomadic Rebels">
     <Culture name="gyalrong" faction="Nomadic Rebels" />
-    <Culture name="qiang" faction="Nomadic Rebels" />
+    <Culture name="qiang" faction="Alania" />
     <Culture name="tangut" faction="Nomadic Rebels" />
   </Heritage>
-  <Heritage name="heritage_hurrian" faction="Sophenian Assembly">
+  <Heritage name="heritage_hurrian" faction="Armenia Pretenders">
     <Culture name="haburi" faction="Tauri" />
     <Culture name="harrani" faction="Arran" />
-    <Culture name="ishuwan" faction="Sophenian Assembly" />
-    <Culture name="kizzuni" faction="Sophenian Assembly" />
-    <Culture name="shubrian" faction="Sophenian Assembly" />
+    <Culture name="ishuwan" faction="Armenia Pretenders" />
+    <Culture name="kizzuni" faction="Armenia Pretenders" />
+    <Culture name="shubrian" faction="Armenia Pretenders" />
     <Culture name="tukri" faction="Tauri" />
     <Culture name="zalwari" faction="Tauri" />
-    <Culture name="Arverni" faction="Arverni" />
-    <Culture name="Balari" faction="Balari" />
+    <Culture name="Arverni" faction="Armenia Pretenders" />
     <Culture name="Galabri" faction="Galabri" />
   </Heritage>
-  <Heritage name="heritage_central_african" faction="African Rebels">
-    <Culture name="hausa" faction="African Rebels" />
-    <Culture name="kanuri" faction="African Rebels" />
-    <Culture name="nupe" faction="African Rebels" />
-    <Culture name="sao" faction="African Rebels" />
+  <Heritage name="heritage_central_african" faction="Garamantians">
+    <Culture name="hausa" faction="Garamantians" />
+    <Culture name="kanuri" faction="Garamantians" />
+    <Culture name="nupe" faction="Garamantians" />
+    <Culture name="sao" faction="Garamantians" />
   </Heritage>
-  <Heritage name="heritage_hmongic" faction="Avaroi">
-    <Culture name="hmong" faction="Avaroi" />
-    <Culture name="yao" faction="Avaroi" />
+  <Heritage name="heritage_hmongic" faction="Morini">
+    <Culture name="hmong" faction="Nomadic Rebels" />
+    <Culture name="yao" faction="Nomadic Rebels" />
   </Heritage>
-  <Heritage name="heritage_magyar" faction="Himyar">
-    <Culture name="hungarian" faction="Himyar" />
-    <Culture name="kulfoldi" faction="Magiaroi" />
-    <Culture name="mogyer" faction="Magiaroi" />
-    <Culture name="szekely" faction="Magiaroi" />
-    <Culture name="transylvanian" faction="Magiaroi" />
+  <Heritage name="heritage_magyar" faction="Sabirs">
+    <Culture name="hungarian" faction="Magiaroi" />
+    <Culture name="kulfoldi" faction="Sabirs" />
+    <Culture name="mogyer" faction="Sabirs" />
+    <Culture name="szekely" faction="Sabirs" />
+    <Culture name="transylvanian" faction="Sabirs" />
+    <Culture name="Magiaroi" faction="Magiaroi" />
   </Heritage>
   <Heritage name="heritage_hunnic" faction="Hunnic Rebels">
     <Culture name="hunnic" faction="Hunnic Rebels" />
   </Heritage>
-  <Heritage name="heritage_japonic" faction="Saxoni">
+  <Heritage name="heritage_japonic" faction="Saxons">
     <Culture name="japanese" faction="Nomadic Rebels" />
     <Culture name="ryukyuan" faction="Nomadic Rebels" />
   </Heritage>
-  <Heritage name="heritage_tungusic" faction="Tulingi">
-    <Culture name="jurchen" faction="Aorsoi" />
-    <Culture name="mohe" faction="Aorsoi" />
+  <Heritage name="heritage_tungusic" faction="Siraces">
+    <Culture name="jurchen" faction="Siraces" />
+    <Culture name="mohe" faction="Siraces" />
   </Heritage>
   <Heritage name="heritage_ugro_permian" faction="Avaroi">
     <Culture name="khanty" faction="Avaroi" />
@@ -743,10 +745,10 @@
     <Culture name="serer" faction="Numidian Rebels" />
     <Culture name="wolof" faction="Numidian Rebels" />
   </Heritage>
-  <Heritage name="heritage_tocharian" faction="Baktrian Secessionists">
+  <Heritage name="heritage_tocharian" faction="Characene">
     <Culture name="tocharian" faction="Aria" />
   </Heritage>
-  <Heritage name="heritage_viet" faction="Venedi">
+  <Heritage name="heritage_viet" faction="Avaroi">
     <Culture name="viet" faction="Avaroi" />
   </Heritage>
 </Cultures>

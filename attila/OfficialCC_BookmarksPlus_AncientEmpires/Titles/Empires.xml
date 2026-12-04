@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Titles>
+  <!--This is to assign MEN-AT-ARMS units based on title key and not owner culture-->
+  <!--Levies do not take part in this!!-->
+  <!--DEFAULT value does not work here, every unit must have a unit key-->
+  <!--title_key = key of the landed title-->
+  <!--Siege units (MenAtArm with siege="true") are EXCLUDED from title XMLs-->
+  <!--They are handled by the faction processing pipeline instead-->
+  <Faction title_key="e_aarlud_khanate" name="Empire of Aarlud Khanate"/>
+  <Faction title_key="e_abyssinia" name="Empire of Abyssinia"/>
+  <Faction title_key="e_aegyptus" name="Empire of Aegyptus"/>
+  <Faction title_key="e_africa" name="Empire of Africa"/>
+  <Faction title_key="e_amur" name="Empire of Amur"/>
+  <Faction title_key="e_anatolia" name="Empire of Anatolia"/>
+  <Faction title_key="e_andong" name="Empire of Andong"/>
+  <Faction title_key="e_arabia" name="Empire of Arabia"/>
+  <Faction title_key="e_armenia" name="Empire of Armenia">
+    <General key="ai_slave_bodyguard"/>
+    <Knights key="ai_slave_cav"/>
+    <MenAtArm type="abudrar" key="ai_slave_slingers"/>
+    <MenAtArm type="accolade_maa_archers" key="ai_slaves_skirmishers"/>
+    <MenAtArm type="accolade_maa_elephantiers" key="ai_slave_gladiators"/>
+    <MenAtArm type="accolade_maa_handgunners" key="ai_slave_spears"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="ai_slave_looted"/>
+    <MenAtArm type="accolade_maa_lancers" key="ai_slave_swords"/>
+  </Faction>
+  <Faction title_key="e_azania" name="Empire of Azania"/>
+  <Faction title_key="e_bactria" name="Empire of Bactria"/>
+  <Faction title_key="e_baruun_khanate" name="Empire of Baruun Khanate"/>
+  <Faction title_key="e_bengal" name="Empire of Bengal"/>
+  <Faction title_key="e_beth_nahrain" name="Empire of Beth Nahrain"/>
+  <Faction title_key="e_blue_horde" name="Empire of Blue Horde"/>
+  <Faction title_key="e_britannia" name="Empire of Britannia"/>
+  <Faction title_key="e_brunei" name="Empire of Brunei"/>
+  <Faction title_key="e_byzantium" name="Empire of Byzantium">
+    <General key="ai_byzantium_picked_cav"/>
+    <Knights key="ai_merc_tarantine_cav"/>
+    <MenAtArm type="abudrar" key="ai_aor_hel_cretan_archers_allied"/>
+    <MenAtArm type="accolade_maa_archers" key="ai_greek_archers"/>
+    <MenAtArm type="accolade_maa_cameliers" key="ai_merc_galatian_cavalry"/>
+    <MenAtArm type="accolade_maa_crossbowers" key="ai_greek_slingers"/>
+    <MenAtArm type="accolade_maa_elephantiers" key="ai_merc_galatian_warband"/>
+    <MenAtArm type="accolade_maa_handgunners" key="ai_merc_thureophoroi"/>
+    <MenAtArm type="accolade_maa_lancers" key="ai_byzantium_picked_men"/>
+    <MenAtArm type="accolade_maa_pikes" key="ai_merc_cretan_arch"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="ai_greek_javelinmen"/>
+  </Faction>
+  <Faction title_key="e_carpathia" name="Empire of Carpathia"/>
+  <Faction title_key="e_chagatai" name="Empire of Chagatai"/>
+  <Faction title_key="e_deccan" name="Empire of Deccan"/>
+  <Faction title_key="e_france" name="Empire of France"/>
+  <Faction title_key="e_germany" name="Empire of Germany"/>
+  <Faction title_key="e_golden_horde" name="Empire of Golden Horde"/>
+  <Faction title_key="e_goryeo" name="Empire of Goryeo"/>
+  <Faction title_key="e_great_liao" name="Empire of Great Liao"/>
+  <Faction title_key="e_great_yuan" name="Empire of Great Yuan"/>
+  <Faction title_key="e_guinea" name="Empire of Guinea"/>
+  <Faction title_key="e_hindustan" name="Empire of Hindustan"/>
+  <Faction title_key="e_hre" name="Empire of Hre"/>
+  <Faction title_key="e_ilkhanate" name="Empire of Ilkhanate"/>
+  <Faction title_key="e_illyria" name="Empire of Illyria"/>
+  <Faction title_key="e_italy" name="Empire of Italy"/>
+  <Faction title_key="e_japan" name="Empire of Japan"/>
+  <Faction title_key="e_jin" name="Empire of Jin"/>
+  <Faction title_key="e_jingyang" name="Empire of Jingyang"/>
+  <Faction title_key="e_kambuja" name="Empire of Kambuja"/>
+  <Faction title_key="e_kanem_bornu" name="Empire of Kanem Bornu"/>
+  <Faction title_key="e_kara_khitai" name="Empire of Kara Khitai"/>
+  <Faction title_key="e_kirghiz_khanate" name="Empire of Kirghiz Khanate"/>
+  <Faction title_key="e_latin_empire" name="Empire of Latin Empire"/>
+  <Faction title_key="e_liangyi" name="Empire of Liangyi"/>
+  <Faction title_key="e_lingnan" name="Empire of Lingnan"/>
+  <Faction title_key="e_macedonia" name="Empire of Macedonia"/>
+  <Faction title_key="e_maghreb" name="Empire of Maghreb"/>
+  <Faction title_key="e_majapahit" name="Empire of Majapahit"/>
+  <Faction title_key="e_mali" name="Empire of Mali"/>
+  <Faction title_key="e_minister_censor" name="Empire of Minister Censor"/>
+  <Faction title_key="e_minister_chancellor" name="Empire of Minister Chancellor"/>
+  <Faction title_key="e_minister_grand_marshal" name="Empire of Minister Grand Marshal"/>
+  <Faction title_key="e_minister_of_justice" name="Empire of Minister Of Justice"/>
+  <Faction title_key="e_minister_of_personnel" name="Empire of Minister Of Personnel"/>
+  <Faction title_key="e_minister_of_revenue" name="Empire of Minister Of Revenue"/>
+  <Faction title_key="e_minister_of_rites" name="Empire of Minister Of Rites"/>
+  <Faction title_key="e_minister_of_war" name="Empire of Minister Of War"/>
+  <Faction title_key="e_minister_of_works" name="Empire of Minister Of Works"/>
+  <Faction title_key="e_mongol_empire" name="Empire of Mongol Empire"/>
+  <Faction title_key="e_mongolia" name="Empire of Mongolia"/>
+  <Faction title_key="e_north_sea" name="Empire of North Sea"/>
+  <Faction title_key="e_nusantara" name="Empire of Nusantara"/>
+  <Faction title_key="e_omnod_dalai_khanate" name="Empire of Omnod Dalai Khanate"/>
+  <Faction title_key="e_oriens" name="Empire of Oriens"/>
+  <Faction title_key="e_outremer" name="Empire of Outremer"/>
+  <Faction title_key="e_persia" name="Empire of Persia"/>
+  <Faction title_key="e_rajastan" name="Empire of Rajastan"/>
+  <Faction title_key="e_red_horde" name="Empire of Red Horde"/>
+  <Faction title_key="e_russia" name="Empire of Russia"/>
+  <Faction title_key="e_ruucuu" name="Empire of Ruucuu"/>
+  <Faction title_key="e_scandinavia" name="Empire of Scandinavia"/>
+  <Faction title_key="e_siberia" name="Empire of Siberia"/>
+  <Faction title_key="e_slavia" name="Empire of Slavia"/>
+  <Faction title_key="e_spain" name="Empire of Spain"/>
+  <Faction title_key="e_srivijaya" name="Empire of Srivijaya"/>
+  <Faction title_key="e_suvarnabhumi" name="Empire of Suvarnabhumi"/>
+  <Faction title_key="e_tartaria" name="Empire of Tartaria"/>
+  <Faction title_key="e_tibet" name="Empire of Tibet"/>
+  <Faction title_key="e_timurids" name="Empire of Timurids"/>
+  <Faction title_key="e_togskol_khanate" name="Empire of Togskol Khanate"/>
+  <Faction title_key="e_turan" name="Empire of Turan"/>
+  <Faction title_key="e_uyghur_khanate" name="Empire of Uyghur Khanate"/>
+  <Faction title_key="e_viet" name="Empire of Viet"/>
+  <Faction title_key="e_wendish_empire" name="Empire of Wendish Empire"/>
+  <Faction title_key="e_west_slavia" name="Empire of West Slavia"/>
+  <Faction title_key="e_white_horde" name="Empire of White Horde"/>
+  <Faction title_key="e_yongliang" name="Empire of Yongliang"/>
+  <Faction title_key="e_zhongyuan" name="Empire of Zhongyuan"/>
+  <Faction title_key="h_china" name="Hegemony of China"/>
+  <Faction title_key="h_dar_al_islam" name="Hegemony of Dar Al Islam"/>
+  <Faction title_key="h_eastern_roman_empire" name="Hegemony of Eastern Roman Empire">
+    <General key="ai_rom_legatus"/>
+    <Knights key="ai_merc_getic_horse_archers"/>
+    <MenAtArm type="abudrar" key="ai_merc_kushite_longbows"/>
+    <MenAtArm type="accolade_maa_archers" key="ai_merc_eastern_archers"/>
+    <MenAtArm type="accolade_maa_cameliers" key="ai_merc_celtic_cavalry"/>
+    <MenAtArm type="accolade_maa_crossbowers" key="ai_merc_illyrian_peltast"/>
+    <MenAtArm type="accolade_maa_elephantiers" key="ai_merc_african_elephants"/>
+    <MenAtArm type="accolade_maa_handgunners" key="ai_merc_sarmatian_cata"/>
+    <MenAtArm type="accolade_maa_horse_archers" key="ai_merc_tarantine_cav"/>
+    <MenAtArm type="accolade_maa_lancers" key="ai_merc_saka_cataphracts"/>
+    <MenAtArm type="accolade_maa_outriders" key="ai_merc_cadusii_hillmen"/>
+    <MenAtArm type="accolade_maa_pikes" key="ai_merc_lucanian_spearmen"/>
+    <MenAtArm type="accolade_maa_skirmishers" key="ai_merc_libyan_skirms"/>
+    <MenAtArm type="accolade_maa_vanguards" key="ai_merc_celtic_warband"/>
+  </Faction>
+  <Faction title_key="h_india" name="Hegemony of India"/>
+  <Faction title_key="h_roman_empire" name="Hegemony of Roman Empire"/>
+</Titles>
